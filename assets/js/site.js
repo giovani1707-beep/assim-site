@@ -3,6 +3,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const EN = (document.documentElement.lang || '').toLowerCase().startsWith('en');
 
   /* Mobile menu */
   const header = $('header[data-hdr]');
@@ -11,15 +12,19 @@
     if (!header) return;
     header.dataset.menu = open ? 'open' : 'closed';
     burger && burger.setAttribute('aria-expanded', String(open));
-    burger && burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    burger && burger.setAttribute('aria-label', EN ? (open ? 'Close menu' : 'Open menu') : (open ? 'Fechar menu' : 'Abrir menu'));
   };
   burger && burger.addEventListener('click', () => setMenu(header.dataset.menu !== 'open'));
   window.addEventListener('resize', () => { if (window.innerWidth > 1100) setMenu(false); });
 
-  /* Language toggle (visual only for now) */
+  /* Language toggle: Portuguese pages live at the root, English copies in /en/ */
   $$('.as-toggle').forEach(t => $$('button', t).forEach(b => b.addEventListener('click', () => {
-    t.dataset.lang = b.dataset.lang;
+    const want = b.dataset.lang;
+    if ((want === 'en') === EN) return;
+    t.dataset.lang = want;
     $$('button', t).forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    const file = (location.pathname.split('/').pop() || 'index.html') + location.hash;
+    location.href = (want === 'en' ? 'en/' : '../') + file;
   })));
 
   /* Filiação modal */
