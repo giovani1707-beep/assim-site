@@ -597,3 +597,11 @@ a.obr:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 @media (max-width: 760px) {
   .display-n { font-size: 88px; line-height: 84px; }
 }
+
+/* Tweaks 2026-11-22 */
+[data-hdr-brand],[data-hdr-lang],[data-hdr-cta],[data-hdr-burger]{box-shadow:4px 4px 12px #00000015 !important}
+header[data-menu="open"] [data-hdr-brand],header[data-menu="open"] [data-hdr-lang],header[data-menu="open"] [data-hdr-cta]{box-shadow:none !important}
+
+.as-card .chips .as-chip--tag { height: auto; padding: 2px 12px; font-size: 16px; line-height: 24px; letter-spacing: -0.3px; }
+.doc--normas .doc__toc { top: 150px; }
+.doc--normas .normas { max-width: 760px; }
