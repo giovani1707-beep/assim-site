@@ -18,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from shell import SITE, page, EXT, ROW_ARROW
 from docs_v2 import shell_body
+import minc
 
 E = html.escape
 SRC = os.path.join(HERE, "originais", "compliance")
@@ -65,7 +66,7 @@ def item(label, year):
         h = href_for("Artigo 2o Inciso XII Demonstrações Contábeis", year)
         return row(label, h, "PDF · Demonstrações contábeis")
     if h is None and "§ 1o." in label:
-        return row(label, None, "Acesso dado diretamente ao MinC (ver notas)")
+        return row(label, None, "Acesso dado diretamente ao Ministério da Cultura (ver notas)")
     if h is None:
         raise KeyError(label)
     if "filesusr.com" in h:
@@ -75,7 +76,7 @@ def item(label, year):
     if h.startswith(WIX):
         p = h[len(WIX):]
         m = {
-            "atasassim": ("transparencia.html#atas", "Atas das assembleias"),
+            "atasassim": ("atas.html", "Atas das assembleias"),
             "estatuto-social-1": ("estatuto-social.html#capitulo-vi", "Capítulo VI do Estatuto social"),
             "diretoria2022a2025publico": ("quem-somos.html#diretoria", "Quem somos · Diretoria"),
             "votodirigente": ("#voto", "Nesta página"),
@@ -198,7 +199,7 @@ def build(year):
             2021: "Informações publicadas em 2021 para cumprir a Lei 9.610/1998 (art. 98-B) e a Instrução Normativa 05/2021, com os documentos originais em PDF."}[year]
     body = shell_body(None, "Transparência · Compliance", f"Compliance {year}", lead, toc, "\n".join(B))
     desc = f"Compliance {year} da ASSIM: informações de transparência exigidas pela Lei 9.610/1998 e pela Instrução Normativa, com os documentos originais."
-    open(os.path.join(SITE, f"compliance-{year}.html"), "w", encoding="utf-8").write(page(f"Compliance {year}", desc, None, body))
+    open(os.path.join(SITE, f"compliance-{year}.html"), "w", encoding="utf-8").write(minc.pt(page(f"Compliance {year}", desc, None, body)))
     # word check: every word of the old page (minus menu and skipped item) is on the new page
     words = lambda s: re.findall(r"[0-9A-Za-zÀ-ÿº°ª]+", s)
     src = t.split("Compliance - Portal da Transparência")[1].replace("bottom of page", "")
@@ -264,15 +265,56 @@ def atas_section():
     return '<div class="services">' + "".join(cards) + "</div>"
 
 
+SIDE = ('<div class="hero__side on-sunken"><span class="as-chip as-chip--eyebrow" style="align-self:flex-start">Atalhos</span>'
+        '<div class="as-quick">{links}</div>'
+        '<p class="small">Base legal: Lei 9.610/1998, Lei 12.853/2013, Decreto 9.574/2018 e Instrução Normativa do Ministério da Cultura nº 7/2023.</p></div>')
+
+
+def hero(title, lead, links):
+    q = "".join(f'<a href="{h}">{E(t)}</a>' for h, t in links)
+    return (f'<section class="wrap hero"><div class="hero__card on-orange-soft"><span class="as-chip as-chip--eyebrow">Transparência</span>'
+            f'<div class="stack"><h1 class="h1">{E(title)}</h1><p class="lead">{E(lead)}</p></div></div>' + SIDE.format(links=q) + "</section>")
+
+
+def atas_page():
+    body = (hero("Atas das assembleias",
+                 "Assembleias gerais ordinárias (AGO) e extraordinárias (AGE) da ASSIM, com estatutos e orçamentos aprovados. Cada item abre o documento original em PDF.",
+                 [("compliance.html", "Compliance"), ("transparencia.html", "Transparência"), ("estatuto-social.html", "Estatuto social")])
+            + '\n<section class="section"><div class="wrap stack-6">' + atas_section() + "</div></section>")
+    desc = "Atas das assembleias gerais da ASSIM (AGO e AGE), ano a ano, com os documentos originais."
+    open(os.path.join(SITE, "atas.html"), "w", encoding="utf-8").write(page("Atas das assembleias", desc, "atas.html", body))
+
+
+def compliance_page(s):
+    """compliance.html: 'Compliance por ano' + 'O que a lei pede', copied from transparencia.html."""
+    i = s.index('<div id="compliance"')
+    j = s.index("</div></div></div>", i) + len("</div></div></div>")
+    card = s[i:j].replace('<div id="compliance" style="scroll-margin-top:96px">', "<div>")
+    k = s.index("<!-- compliance-v2 -->")
+    k = s.rindex('<section class="section">', 0, k)
+    m = s.index("</section>", k) + len("</section>")
+    obr = s[k:m].replace("<!-- compliance-v2 -->", "")
+    obr = re.sub(r'href="#(?!atas)([\w-]+)"', r'href="transparencia.html#\1"', obr)
+    body = (hero("Compliance",
+                 "As informações que a Lei 12.853/2013 e as normas do Ministério da Cultura pedem que a ASSIM publique, ano a ano.",
+                 [("atas.html", "Atas"), ("transparencia.html", "Transparência"), ("legislacao.html", "Legislação")])
+            + '\n<section class="section"><div class="wrap services">' + card + "</div></section>\n" + obr)
+    desc = "Compliance da ASSIM: as informações exigidas pela Lei 12.853/2013 e pelo Ministério da Cultura, ano a ano."
+    open(os.path.join(SITE, "compliance.html"), "w", encoding="utf-8").write(minc.pt(page("Compliance", desc, "compliance.html", body)))
+
+
+ATAS_LINK = ('<section class="section" id="atas" style="padding-top:0;scroll-margin-top:96px">\n  <div class="wrap stack-6">\n'
+             '    <div class="stack" data-reveal><h2 class="h2">Atas das assembleias</h2><p class="body">Assembleias gerais ordinárias (AGO) e extraordinárias (AGE) da ASSIM, de 2013 a 2024.</p></div>\n'
+             '    <div data-reveal><a class="as-btn as-btn--dark as-btn--icon-end" href="atas.html">Ver todas as atas' + ROW_ARROW.replace("<svg ", '<svg class="arrow" ') + "</a></div>\n  ")
+
+
 def transparencia():
     p = os.path.join(SITE, "transparencia.html")
     s = open(p, encoding="utf-8").read()
     i = s.index('<section class="section" id="atas"')
     j = s.index("</section>", i)
-    sec = s[i:j]
-    a = sec.index('<div class="services">')
-    sec = sec[:a] + atas_section() + "\n  </div>\n"
-    s = s[:i] + sec + s[j:]
+    s = s[:i] + ATAS_LINK + s[j:]
+    s = s.replace('href="#atas"', 'href="atas.html"')
     # compliance rows
     for old_href, new, label in [
         ("https://assimbackup.wixsite.com/assim-2016/c%C3%B3pia-compliance-2021-publico", "compliance-2021.html", "2021"),
@@ -282,7 +324,10 @@ def transparencia():
         assert rx.search(s), label
         s = rx.sub(lambda m: f'<a class="as-row" href="{new}"><span class="as-row__text"><span class="as-row__label">{label}</span>'
                    f'<span class="as-row__note">Compliance {label}</span></span>{ROW_ARROW}</a>', s, count=1)
+    s = minc.pt(s).replace(">Publicadas nesta página<", ">Página de atas<")
     open(p, "w", encoding="utf-8").write(s)
+    atas_page()
+    compliance_page(s)
 
 
 CSS_MARK = "/* compliance-antigo */"

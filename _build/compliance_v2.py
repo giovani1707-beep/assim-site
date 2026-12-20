@@ -2,7 +2,7 @@
 and the new page did not (www.assim.org.br/cópia-compliance-2025, read on 2026-12-20).
 
 1. "O que a lei pede, e onde está": a note on the legal basis, and one card per item the old page
-   marks "Enviado ao MinC por meio da plataforma" (IN MinC nº 7/2023, art. 11 IV, VII, VIII, IX, X, XI
+   marks "Enviado ao Ministério da Cultura por meio da plataforma" (IN MinC nº 7/2023, art. 11 IV, VII, VIII, IX, X, XI
    and art. 13 V). Atas and balanço were already there.
 2. A new section with the items the old page marks "informação prestada exclusivamente pelo ente
    arrecadador" (ECAD): art. 11 III and VIII b, art. 13 II a-d, and the atas of ECAD's commissions.
@@ -35,7 +35,7 @@ ECAD = [
     ("Titularidade não identificada", "Distribuição dos valores cujos titulares não foram identificados em 5 anos."),
 ]
 NOTE = ('<p class="body" data-reveal style="max-width:800px">Itens do art. 98-B da Lei 9.610/1998, incluído pela Lei 12.853/2013, '
-        'e dos arts. 11 e 13 da Instrução Normativa MinC nº 7/2023. Os itens marcados como “Enviado ao MinC” são entregues '
+        'e dos arts. 11 e 13 da Instrução Normativa do Ministério da Cultura nº 7/2023. Os itens marcados como “Enviado ao Ministério da Cultura” são entregues '
         'pela plataforma oficial do Ministério da Cultura.</p>')
 
 
@@ -52,12 +52,12 @@ def main():
     h2 = '<h2 class="h2" data-reveal>O que a lei pede, e onde está</h2>'
     s = s.replace(h2, MARK + h2 + "\n    " + NOTE, 1)
 
-    resp = ('<a class="obr" href="normas-gerais-de-cadastro.html" data-reveal>' + CHIP.format("Enviado ao MinC") +
+    resp = ('<a class="obr" href="normas-gerais-de-cadastro.html" data-reveal>' + CHIP.format("Enviado ao Ministério da Cultura") +
             '<h3 class="obr__t">Resposta em 60 dias</h3><p class="small">Pedidos de correção de cadastro e de prestação de contas '
             'são respondidos em até 60 dias.</p><span class="obr__go">' + ARROW + '</span></a>')
     a = s.index('<div class="obrs">', s.index(MARK))
     b = s.index("</div>\n  </div>\n</section>", a)
-    s = s[:b] + "".join(card(t, d, "Enviado ao MinC") for t, d in MINC) + resp + s[b:]
+    s = s[:b] + "".join(card(t, d, "Enviado ao Ministério da Cultura") for t, d in MINC) + resp + s[b:]
 
     ecad = ('\n\n<section class="section" style="padding-top:0">\n  <div class="wrap stack-6">\n'
             '    <div class="stack"><h2 class="h2" data-reveal>O que é informado pelo ECAD</h2>\n'

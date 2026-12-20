@@ -65,7 +65,7 @@ def normas_page():
     html_, toc = pages3.normas_parse.render(pages3.normas_parse.normas())
     lis = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
     side = pages3.side_box("Prazo de resposta", """<span class="display-n">60</span><span class="h3" style="margin-top:-8px">dias</span>
-      <p class="small">É o prazo para a ASSIM responder pedidos sobre inconsistências no cadastro e na prestação de contas, conforme a IN MinC nº 7/2023.</p>""")
+      <p class="small">É o prazo para a ASSIM responder pedidos sobre inconsistências no cadastro e na prestação de contas, conforme a IN do Ministério da Cultura nº 7/2023.</p>""")
     body = f"""
 <section class="section"><div class="wrap"><div class="doc doc--normas">
   <nav class="doc__toc" aria-label="Seções das normas"><span class="panel__title">Nesta página</span><ol>{lis}</ol></nav>

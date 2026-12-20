@@ -48,6 +48,12 @@ def dictionary():
             if line.strip() and not line.startswith("#"):
                 k, en = line.split("\t", 1)
                 d[k] = en
+    import minc  # 'MinC' became 'Ministério da Cultura' in the pages: alias the old keys
+    for k, v in list(d.items()):
+        if "MinC" in v:
+            d[k] = v = minc.en(v)
+        if "MinC" in k and minc.pt(k) not in d:
+            d[minc.pt(k)] = v
     for s in pt:
         if s not in d and money(s):
             d[s] = money(s)

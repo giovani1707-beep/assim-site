@@ -224,7 +224,7 @@ def normas_gerais():
     html_, toc = normas_parse.render(normas_parse.normas())
     chips = "".join(f'<a class="as-chip" href="#{i}">{t}</a>' for i, t in toc)
     side = side_box("Prazo de resposta", """<span class="display-n">60</span><span class="h3" style="margin-top:-8px">dias</span>
-      <p class="small">É o prazo para a ASSIM responder pedidos sobre inconsistências no cadastro e na prestação de contas, conforme a IN MinC nº 7/2023.</p>""")
+      <p class="small">É o prazo para a ASSIM responder pedidos sobre inconsistências no cadastro e na prestação de contas, conforme a IN do Ministério da Cultura nº 7/2023.</p>""")
     body = f"""
 <section class="section"><div class="wrap stack-6">
   <div class="chips" data-reveal aria-label="Seções das normas">{chips}</div>
