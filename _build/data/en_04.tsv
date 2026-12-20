@@ -1,0 +1,240 @@
+720	The details on the registration form must match the details given on form 158.
+721	It is recommended that the co-writers' details be filled in completely, namely:
+722	If form 158 does not give the author(s)' full details, an author record marked “Pending Identification” will be created in ECAD's system for that author or those authors.
+723	Each author's percentage must be stated, totaling 100% of the composition. On this point:
+724	The percentage must appear on form 158.
+725	Staff carrying out the registration are not allowed to calculate the work's percentages.
+726	The CONTRACT DATE must be stated.
+727	If the published share of the work belongs to a rights holder who does NOT BELONG to ASSIM, registration will only be authorized if the ASSIM rights holder requesting it fills in form 158 completely, including the full details of the share published by the co-writer.
+728	In this case, the specific form must be used: REGISTRATION FORM FOR A BRAZILIAN MUSICAL WORK WITH CO-WRITERS, giving the publisher's details, the corresponding percentages and the contract date.
+729	It is strongly recommended that published works be registered by the publisher that holds the work. However, when the author has the contract they signed and the information required above, ASSIM may carry out the registration, always with the approval of the Registration Supervisor.
+730	With ISRC, by the record producer
+731	The requester must be a rights holder of the sound recording and must be a member of ASSIM in the RECORD PRODUCER category.
+732	The base document for registering the sound recording is the ISRC PDF (exported from SISRC).
+733	Independent producers must present authorization to record the musical work when requesting registration of the sound recording.
+734	The participation of session musicians must be declared. If there are no session musicians on the recording, this must be stated in the recording's “notes” field.
+735	A sound recording may have more than one record producer sharing ownership.
+736	It is recommended that the details of the musical work linked to the recording, as well as its authors' full details, be filled in completely. However, if the recording does not provide them, “pending identification” codes will be created for both the work and its rights holders.
+737	With ISRC, by the performer
+738	Sound recording registrations requested by the performer are not authorized when the base document is the ISRC form, under collective management rules.
+739	With label/liner notes, by the performer
+740	The requester must be a rights holder of the sound recording and must be a member of ASSIM in the PERFORMER category.
+741	The base document for registering the sound recording is the recording's liner notes (label) together with the ownership declaration provided by ASSIM (liner notes + declaration make up the mandatory kit for this type of registration).
+742	The performer must declare any partners in performing the recording, if there are any.
+743	Requests by session musicians
+744	Sound recording registrations requested by session musicians are not authorized, under collective management rules.
+745	Every registration requested to release held royalties must be reviewed taking into account:
+746	The rights holder's profile.
+747	Check whether the rights holder has original registered repertoire and whether the repertoire is legacy (in that case, documentation must be requested).
+748	Check whether the rights holder only registers repertoire to release held royalties.
+749	Check whether the rights holder has repertoire on platforms, YouTube and other outlets, to confirm they are a legitimate rights holder.
+750	Ask for the audio to be sent so the song's originality can be reviewed.
+751	Ask the rights holder about authorization to record the musical work when releasing held royalties for VERSIONS, for both the work and the recording.
+752	In accordance with CHAPTER IV, ON MONITORING, of Normative Instruction 7 of 2023, Art. 13: &quot;Associations and the collecting body shall comply, in their actual operations as well as in their bylaws and other formal documents, with Title VI of Law No. 9,610 of 1998, and with the following obligations:<br><br>V - Receive and, within 60 (sixty) days, respond to the member's request (wording amended by MinC Normative Instruction No. 8/2023):<br>a) regarding inconsistencies and the need to correct the registration provided for in articles 14 and 15; and<br>b) regarding the accountability referred to in §2 of article 15 and any inconsistency in the amounts paid&quot;.
+753	Everything you need, in one place
+754	Register works and recordings, update your details, clear shows and track your payouts. To see statements and amounts, go to SATWEB.
+755	Next ASSIM payout
+756	of {{ repasse.mes }}
+757	Payments are <b>monthly</b>, always on the 25th. Statements are available only on SATWEB.
+758	What do you need to do?
+759	Search: ISRC, email, show, payout…
+760	Nothing found for “{{ q }}”. Try another term or talk to us on WhatsApp.
+761	Filed with a public body, such as Brazil's National Library. It serves as proof of authorship of the work.
+762	Done with a collective management association like ASSIM. It's what allows your public performance royalties to be collected and distributed.
+763	A contract with a music publisher, which takes over the commercial exploitation of the work.
+764	March
+765	It's today
+766	1 day to go
+767	${dias} days to go
+768	Form
+770	Page
+771	External
+772	Registering your repertoire
+773	Works, recordings and music for audiovisual. Read the registration rules before sending.
+774	New work registration
+775	Single form · reviewed in up to 22 business days
+776	Change of title, ownership or percentage
+777	Templates for each type of change
+778	Recordings and ISRC registration
+779	Audiovisual registration
+780	Buyouts, cue sheets and work registration
+781	Rules for works and recordings
+782	Monthly payouts on the 25th and held royalties search.
+783	Payout statements
+784	Available only on SATWEB
+785	Payout and royalty category schedule
+786	Held royalties search
+787	Change payment method
+788	Paying is the promoter's duty. The show setlist ensures correct distribution.
+789	Musical work clearance
+790	Sound recording clearance
+791	Send a show setlist
+792	Your details
+793	Keep your contact details up to date so you never miss a payout or notice.
+794	Update phone or address
+795	Verify or change email
+796	Lookups and tools
+797	Search works from every association and keep SISRC up to date.
+798	ECADNET: search works and recordings
+799	Public database of every association
+800	Search for works · ASSIM
+801	How to search works, recordings and rights holders on ECADNET, ECAD's public database.
+802	Search works, recordings and rights holders
+803	ECADNET is ECAD's public database, with all Brazilian and foreign repertoire registered by every association. It's free and open to anyone.
+804	Open ECADNET
+805	What you can search
+806	Musical work
+807	The composition and its rights holders
+808	Sound recording
+809	A recording of a work
+810	Rights holder
+811	The repertoire of an author, performer or musician
+812	How to search ECADNET
+813	Create your login
+814	Go to ECADNET and click “Cadastrar” (sign up). Just enter your name and email and create a password.
+815	Log in as the general public
+816	After signing up, click “Login” and choose “Público Geral” (general public).
+817	Search
+818	Choose the type of search, musical work, sound recording or rights holder, and type what you're looking for.
+819	The search happens on ECAD's website (in Portuguese). ASSIM has no access to your ECADNET login details.
+820	Transparency by law
+821	Law 12,853/2013 requires repertoire to be available for public lookup. ECADNET is how every association complies.
+822	Before you record
+823	Recording another writer's song? Look up the rights holders to ask for the right permission.
+824	Check your registration
+825	ASSIM members can check whether their works and recordings are registered correctly.
+826	Do I need to be a member to use ECADNET?
+827	No. ECADNET was created for rights holders and the general public. Anyone can sign up and search.
+828	What's the difference between ECADNET and SATWEB?
+829	<b>ECADNET</b> is the public lookup of every association's repertoire. <b>SATWEB</b> is the ASSIM member's personal portal, with a breakdown of collection and distribution for what they own. <a href="https://satweb.assim.org.br/login.aspx" target="_blank" rel="noopener">Go to SATWEB</a>.
+830	I found an error in my work's registration. What do I do?
+831	If ASSIM manages the work or recording, write to <a href="mailto:cadastro@assim.org.br">cadastro@assim.org.br</a>. To change the title, co-writers or percentages, use the forms in the <a href="painel.html">Member Dashboard</a>.
+832	Does the search only show ASSIM's repertoire?
+833	No. ECADNET brings together all Brazilian and foreign repertoire registered in ECAD's database, from every music collective management association.
+834	Your work doesn't show up yet?
+835	Join ASSIM and we'll register your repertoire with ECAD so you get paid for public performance.
+836	Privacy policy · ASSIM
+837	ASSIM's privacy and personal data policy.
+838	Support and privacy
+839	How ASSIM collects, uses and protects your personal data on the website and in the app.
+840	On this page
+841	Special note for children and teenagers
+842	Special note for legal guardians
+843	Scope and effective date of this policy
+844	We protect and respect your privacy
+845	What data we collect
+846	How we use your data
+847	Your rights and how to manage your data
+848	How we process your personal data
+849	How we look after your data
+850	What cookies are and what they're for
+851	How we keep your data secure
+852	How we may notify you of changes to this policy
+853	About this policy
+854	Questions about your data? Write to our data protection officer: <a href="mailto:assim@assim.org.br">assim@assim.org.br</a>
+855	ASSIM is committed to the highest standards of security and privacy protection for visitors to its website. This Privacy Policy is committed to protecting the registration data of visitors registered on ASSIM's website, and to setting out the rules for processing their personal data within the scope of the services and features of ASSIM's websites, in accordance with the laws in force, transparently and clearly toward you and the market in general. All registration information will be used exclusively by ASSIM. By registering, the user/VISITOR accepts the terms of this Policy and the conditions of use of our environments, both online and through other media. As a condition for accessing and using the exclusive features of our environments, you declare that you have read this Policy fully and carefully, being fully aware of it and thereby giving your free and express agreement to the terms set out herein, including the collection of the Data mentioned here and its use for the purposes specified below. If you do not agree with the provisions of this Policy, you must stop accessing or using our environments.
+856	Please do not register in our environments if you are under 18.
+857	Although we do not allow children and teenagers to register, we recommend that parents supervise their minor children's online activities.
+858	This Policy applies to ASSIM's website and to the mobile app, ASSIM App, available on the App Store and Play Store, and has been in effect since January 1, 2015.
+859	We are committed to the highest standards of security and privacy protection for visitors to our website and mobile app.
+860	So that ASSIM can collect and distribute public performance music royalties and answer questions about copyright and public performance of music through its online channels, it may collect some data, including personal data, from users, which may include: full name, email, CPF, contact phone number and full address. Purposes of data collection: 1. To identify and authenticate you; 2. To fulfill the obligations arising from the use of our services; 3. To enable the collection and distribution of royalties; 4. To strengthen our relationship by informing you about news, features, content and other events we consider relevant; 5. To improve the Collective Management System for Public Performance Music Royalties; 6. Billing procedures; 7. To protect you by preventing fraud and associated risks, and to comply with legal and regulatory obligations. Many of our services depend directly on some of the data listed above, especially registration data. If you choose not to provide some of this data, we may be unable to provide our services to you in whole or in part. In addition to processing data in accordance with this Policy, we also collect and process your data anonymously, meaning in a way that does not personally identify you.
+861	Some sections of ASSIM's website have contact forms for sending personal data (name and email). This data is needed for us to proceed with the request and will only be used for communication between ASSIM and visitors, and will not be passed on to third parties. Personal data provided by filling in the website's forms is used internally to deliver the requested service, which may include the collection and distribution of royalties. You are solely responsible for the confidentiality and proper use of your login and password, as well as for the accuracy and truthfulness, or lack thereof, of the Data you provide or for it being out of date. Please note that it is your responsibility to ensure its accuracy and keep it up to date. ASSIM assumes no responsibility for inaccurate personal data entered in our environments. All personal data collected will be incorporated into ASSIM's database. Likewise, we are not obliged to process or handle any of your data if there are reasons to believe such processing could make us liable for any breach of any applicable law, or if you are using our environments for any illegal, unlawful or immoral purpose. We use the following technologies:<br>– Cookies, and it is up to you to configure your web browser if you wish to block them. In that case, some of the features we offer may be limited;<br>– Google Analytics, to record non-identifiable browsing data for analysis;<br>– RD Station Marketing, to record identified browsing data using name and email to identify leads. Please note: all technologies used will always comply with the laws in force and the terms of this Policy. We do not use any kind of solely automated decision-making that affects you.
+862	If you wish to exercise your rights or have questions about the data you have provided through our environments, contact our data protection officer by email at <a href="mailto:assim@assim.org.br">assim@assim.org.br</a>.
+863	Personal data is processed only for legitimate, lawful purposes related to public performance of music, always in compliance with the laws in force and good market practice. In this way, we aim to:<br>– Improve the distribution of public performance music royalties;<br>– Provide a better experience with ASSIM;<br>– Comply with legal requirements, such as laws, regulations and resolutions;<br>– Meet your needs and expectations as a user of our services;<br>– Value fair, dignified, courteous and equitable treatment, ensuring the confidentiality of information. We know how important privacy and the protection of minors' data are. That is why we do not allow anyone under 18 to create accounts in our environments.
+864	We constantly adjust our processes to ensure that each processing activity uses only the information needed;<br>– We reject and do not authorize data processing for unlawful or abusive discriminatory purposes;<br>– We spread a culture of confidentiality, privacy and data protection throughout the organization through an ongoing awareness and training program;<br>– We monitor the use of personal data and review suspected improper processing from a legal and disciplinary standpoint;<br>– We adopt internal processes and policies that ensure compliance with rules and good practices on personal data protection.
+865	Cookies are small text files sent to and stored on your computer. These small files are used to recognize, track and store your browsing as an internet user;<br>– When you access ASSIM's website, files known as cookies are sent to users' computers. This is common practice on the internet. At ASSIM, these files are used only for statistical purposes (measuring traffic and audience behavior on the website) and will never be used to identify a specific person.<br>– Entering a visitor's personal data on ASSIM's website and accepting browsing cookies are not required to browse the website and are optional;<br>– Users can block cookies directly in their browser, preventing them from being created. They can also delete cookies already stored through the settings of the browser they use.
+866	ASSIM adopts best security practices to ensure the integrity and confidentiality of the data collected, with protection mechanisms against misuse, unauthorized access attempts, fraud, damage, sabotage and theft. Internally, the personal data collected is accessed only by duly authorized professionals, respecting the principles of proportionality, necessity and relevance to the purposes of our service, as well as the commitment to confidentiality and to preserving your privacy under this Policy. ASSIM is committed, as data controller toward website users and as data processor toward the artists linked to the Associations, to using your personal data appropriately, ensuring its integrity and confidentiality and preserving your privacy. In addition, ASSIM undertakes to protect the data it collects and uses, ensuring ethical, transparent and responsible processing of personal data throughout its life cycle. You are also responsible for the confidentiality of your personal data and should always be aware that sharing passwords and access details violates this Policy and may compromise the security of your data and of our environments. For this reason, it is very important that you protect your data against unauthorized access to your computer, account or password, and always make sure to click “log out” when you finish browsing on a shared computer.
+867	We are always improving our Policy, and you acknowledge our right to change its content at any time, according to purpose or need, such as for legal compliance with a provision of law or rule with equivalent legal force. That is why we ask that you read our policy, available in our environments, before using any of our services. If this document is updated in a way that requires new consent, you will be notified through the contact channels you provide.
+868	If any point of this Policy is deemed inapplicable by a Data Authority or a court, the remaining conditions will remain in full force and effect. Through it, you acknowledge that all communication by email (to the addresses you provide), SMS, instant messaging apps or any other digital means is also valid, effective and sufficient for disclosing any matter relating to the services we provide, your data, the conditions under which they are provided or any other matter covered herein, with the sole exception of what this Policy provides otherwise. If you have any questions about the provisions of this Privacy and Data Processing Policy, you may contact us by email at <a href="mailto:assim@assim.org.br">assim@assim.org.br</a>. This Policy will be interpreted under Brazilian law, in the Portuguese language, and the courts of your place of residence are chosen to settle any dispute involving this document, unless otherwise specified regarding personal, territorial or functional jurisdiction under applicable law. If you do not reside in Brazil, and because ASSIM's services are offered only within Brazil, you submit to Brazilian law, agreeing that any dispute must be brought before the courts of the City of São Paulo, State of São Paulo. This English version is provided for convenience; the Portuguese text prevails.
+869	Who we are · ASSIM
+870	The story of ASSIM, founded by Elis Regina in 1978, its mission, values and board.
+871	Founded by Elis Regina. Made by people who live from music.
+872	Since 1978, ASSIM has managed public performance and mechanical rights, for reproduction and synchronization, for performers, musicians, authors, publishers and producers.
+873	year founded
+874	licensed by Brazil's Ministry of Culture
+875	CISAC member
+876	network of 230+ societies
+877	Mission, vision and values
+878	Mission
+879	To represent holders of copyright and neighboring rights, taking part in their recognition and in education about copyright, as a partner to rights holders, upholding the freedom of creators and artists against any interest that might restrict the creation, dissemination or management of their repertoire.
+880	Vision
+881	To be the best copyright and neighboring rights association for individuals in Brazil.
+882	Values
+883	Ethics
+884	Knowledge
+885	Responsibility
+886	Commitment
+887	Integrity
+888	Fellowship
+889	Respect
+890	Marcela Camargo e Godoy de Souza and Marcel Camargo e Godoy, side by side, smiling with arms crossed
+891	Marcela Camargo e Godoy de Souza (COO) and Marcel Camargo e Godoy (CEO)
+892	Executive board
+893	A family of artists at the helm
+894	In 1998, aged 24 and fresh out of ECAD, <b>Marcel Camargo e Godoy</b> decided to bring ASSIM back to life. Since 2002, his sister, <b>Marcela Camargo e Godoy de Souza</b>, has run the association with him.
+895	Coming from a family of artists, the two lead ASSIM with a simple idea: people who make music want to create, record and get on stage. The paperwork should be in the hands of someone they trust, who explains everything simply and handles the rest.
+896	Meet the whole board
+897	Our story
+898	ASSIM was founded with a purpose, sat forgotten for years and only truly came to life in the hands of a family of artists. That's almost 30 years of work that also helped build collective management in Brazil.
+899	Timeline being built with the ASSIM team. Items marked “Date to be confirmed” are still pending review.
+900	Elis Regina founds ASSIM
+901	The Performers and Musicians Association is born with an ideal: to give a voice and protection to those who perform and play Brazilian music.
+902	Two decades on the shelf
+903	After its founding, the association loses momentum and sits practically idle for about 20 years.
+904	The comeback
+905	At 24, fresh out of ECAD, Marcel Camargo e Godoy takes on the challenge of bringing ASSIM back, with his family's support. The association starts again practically from scratch.
+906	Marcela joins the team
+907	Cristiane Marcela Camargo e Godoy de Souza, Marcel's sister, starts working at ASSIM. Today she is the Chief Operating Officer.
+908	Family
+909	Date to be confirmed
+910	A family of artists in the presidency
+911	Coming from a family of artists, the leadership has always put the artist first: Marcel's father served as the association's president and, today, the president is Silvia Maria de Souza Camargo, performer and musician.
+913	First app in the sector
+914	ASSIM becomes the first music association in Brazil to have its own app for members.
+915	45 years and ASSIMPOD
+916	To celebrate the association's 45th anniversary, ASSIMPOD is born: a podcast talking with artists, producers and experts about rights and the music business.
+917	R$37.9 million distributed
+918	ASSIM reaches 19,537 memberships and 152,889 works in ECAD's catalog, with royalties received from eight countries. The board for the 2025–2028 term takes office.
+919	Next milestone
+920	50 years
+921	Half a century standing up for people who live from music.
+922	2025–2028 term
+923	Elected board
+924	President
+926	Performer and musician
+927	Vice president
+929	Author and musician
+930	Chief financial officer
+932	Author
+933	Artistic director
+935	Author, performer and musician
+936	Deputy director
+938	Chief executive officer (CEO)
+940	Chief operating officer (COO)
+942	Bylaws, regulations and reports
+943	Everything the law requires us to publish, organized and easy to find.
+944	Go to Transparency
+945	Be part of this story
+946	Join ASSIM and have your rights looked after by people who understand music.
+947	Annual report 2025 · ASSIM
+948	ASSIM's collection, members, works, recordings and international royalties in 2025.
+949	Transparency · Annual report
+950	Annual report 2025
+951	A year of results in collection, membership growth, work registration and international presence. Every number here is the work of an artist who trusts ASSIM with their creative legacy.
+952	Download the original PDF
+953	Executive summary
+954	collected through ECAD
+955	works in ECAD's catalog
+956	registered sound recordings
+957	new memberships
+958	8 countries
+959	paying royalties
+960	Report sections
+961	Collection
+962	Held royalties
+963	Works and recordings
+964	Members
+965	International
+967	2023 to 2025
+968	Final remarks
+969	In 2025, ASSIM distributed <b>R$37,887,855.33</b> to its rights holders. The amount is split between authors' rights, which pay composers, authors and publishers for creating the works, and neighboring rights, which recognize performers, session musicians and record producers for performing and recording them.
