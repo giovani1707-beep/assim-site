@@ -1,0 +1,299 @@
+[
+ {
+  "arquivo": "paginas/associados.html",
+  "pagina_original": "associados.html",
+  "slug": "/associados",
+  "titulo": "Nossos associados · ASSIM",
+  "descricao": "Conheça artistas, músicos e intérpretes que estão com a ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/atas.html",
+  "pagina_original": "atas.html",
+  "slug": "/atas",
+  "titulo": "Atas das assembleias · ASSIM",
+  "descricao": "Atas das assembleias gerais da ASSIM (AGO e AGE), ano a ano, com os documentos originais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/blog-post.html",
+  "pagina_original": "blog-post.html",
+  "slug": "/blog-post",
+  "titulo": "Titular de direito: o que você precisa saber antes de assinar · ASSIM",
+  "descricao": "Cessão, licença, percentuais e exclusividade: os pontos do contrato que definem quem recebe pela sua música.",
+  "tipo": "template do blog",
+  "fundo_cinza": true
+ },
+ {
+  "arquivo": "paginas/blog.html",
+  "pagina_original": "blog.html",
+  "slug": "/blog",
+  "titulo": "Blog · ASSIM",
+  "descricao": "Notícias e artigos da ASSIM sobre direito autoral, distribuição e mercado da música.",
+  "tipo": "listagem do blog",
+  "fundo_cinza": true
+ },
+ {
+  "arquivo": "paginas/cadastro-audiovisual.html",
+  "pagina_original": "cadastro-audiovisual.html",
+  "slug": "/cadastro-audiovisual",
+  "titulo": "Cadastro em audiovisual · ASSIM",
+  "descricao": "Cadastro de obras e fonogramas em audiovisual, cuesheets e o que saber sobre buyouts.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/cadastro-de-fonogramas.html",
+  "pagina_original": "cadastro-de-fonogramas.html",
+  "slug": "/cadastro-de-fonogramas",
+  "titulo": "Cadastro de fonogramas e ISRC · ASSIM",
+  "descricao": "Como cadastrar fonogramas com ISRC do SISRC, de agregadora ou por rótulo.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/cadastro-de-obras.html",
+  "pagina_original": "cadastro-de-obras.html",
+  "slug": "/cadastro-de-obras",
+  "titulo": "Cadastro de obras · ASSIM",
+  "descricao": "Formulários, regras e prazos para cadastrar obras musicais na ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/canal-de-denuncias.html",
+  "pagina_original": "canal-de-denuncias.html",
+  "slug": "/canal-de-denuncias",
+  "titulo": "Canal de denúncias · ASSIM",
+  "descricao": "Canal de denúncias da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/compliance-2020.html",
+  "pagina_original": "compliance-2020.html",
+  "slug": "/compliance-2020",
+  "titulo": "Compliance 2020 · ASSIM",
+  "descricao": "Compliance 2020 da ASSIM: informações de transparência exigidas pela Lei 9.610/1998 e pela Instrução Normativa, com os documentos originais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/compliance-2021.html",
+  "pagina_original": "compliance-2021.html",
+  "slug": "/compliance-2021",
+  "titulo": "Compliance 2021 · ASSIM",
+  "descricao": "Compliance 2021 da ASSIM: informações de transparência exigidas pela Lei 9.610/1998 e pela Instrução Normativa, com os documentos originais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/compliance.html",
+  "pagina_original": "compliance.html",
+  "slug": "/compliance",
+  "titulo": "Compliance · ASSIM",
+  "descricao": "Compliance da ASSIM: as informações exigidas pela Lei 12.853/2013 e pelo Ministério da Cultura, ano a ano.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/contato.html",
+  "pagina_original": "contato.html",
+  "slug": "/contato",
+  "titulo": "Contato · ASSIM",
+  "descricao": "Telefones, WhatsApp, e-mails por área e endereços da ASSIM em São Paulo e no Rio de Janeiro.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/cronograma-de-repasses.html",
+  "pagina_original": "cronograma-de-repasses.html",
+  "slug": "/cronograma-de-repasses",
+  "titulo": "Cronograma de repasses · ASSIM",
+  "descricao": "Repasse mensal da ASSIM no dia 25 e o cronograma de rubricas do ECAD mês a mês.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/direito-autoral.html",
+  "pagina_original": "direito-autoral.html",
+  "slug": "/direito-autoral",
+  "titulo": "Direito autoral: como funciona · ASSIM",
+  "descricao": "Gestão coletiva, ECAD, direito de autor e direitos conexos explicados de forma simples.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/estatuto-social.html",
+  "pagina_original": "estatuto-social.html",
+  "slug": "/estatuto-social",
+  "titulo": "Estatuto social · ASSIM",
+  "descricao": "Estatuto social da ASSIM, atualizado em 17 de janeiro de 2022: finalidades, categorias de filiação, direitos e deveres, assembleias, diretoria e contas.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/faq.html",
+  "pagina_original": "faq.html",
+  "slug": "/faq",
+  "titulo": "Perguntas frequentes · ASSIM",
+  "descricao": "Respostas sobre filiação, cadastro de obras e fonogramas, ISRC, SATWEB e repasses da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/home.html",
+  "pagina_original": "index.html",
+  "slug": "/",
+  "titulo": "ASSIM · Associação de Intérpretes e Músicos",
+  "descricao": "Gestão coletiva de direitos autorais e conexos para quem vive de música: filiação, cadastro de obras e fonogramas, repasses e atendimento.",
+  "tipo": "home",
+  "fundo_cinza": true
+ },
+ {
+  "arquivo": "paginas/isrc-de-agregadora.html",
+  "pagina_original": "isrc-de-agregadora.html",
+  "slug": "/isrc-de-agregadora",
+  "titulo": "ISRC de agregadora · ASSIM",
+  "descricao": "Como usar o ISRC gerado pela agregadora para cadastrar fonogramas no ECAD.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/legislacao.html",
+  "pagina_original": "legislacao.html",
+  "slug": "/legislacao",
+  "titulo": "Legislação · ASSIM",
+  "descricao": "Leis, tratados e entidades do direito autoral musical, com links para os textos oficiais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/liberacao-de-shows.html",
+  "pagina_original": "liberacao-de-shows.html",
+  "slug": "/liberacao-de-shows",
+  "titulo": "Liberação de shows e eventos · ASSIM",
+  "descricao": "Formulários de liberação de obra e fonograma, roteiro e agenda de shows, e normas da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/manual-do-sisrc.html",
+  "pagina_original": "manual-do-sisrc.html",
+  "slug": "/manual-do-sisrc",
+  "titulo": "Manual do SISRC · ASSIM",
+  "descricao": "Passo a passo do SISRC for Windows, o programa que gera o ISRC dos fonogramas: cadastros, relatórios, migração de dados e administração.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/normas-gerais-de-cadastro.html",
+  "pagina_original": "normas-gerais-de-cadastro.html",
+  "slug": "/normas-gerais-de-cadastro",
+  "titulo": "Normas gerais de cadastro · ASSIM",
+  "descricao": "Normas da ASSIM para cadastro de obras, fonogramas e liberação de crédito retido.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/painel.html",
+  "pagina_original": "painel.html",
+  "slug": "/painel",
+  "titulo": "Painel do Associado · ASSIM",
+  "descricao": "Formulários, cadastros, repasses e contatos para quem já é associado da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/pesquisa-de-obras.html",
+  "pagina_original": "pesquisa-de-obras.html",
+  "slug": "/pesquisa-de-obras",
+  "titulo": "Pesquisa de obras · ASSIM",
+  "descricao": "Como pesquisar obras, fonogramas e titulares no ECADNET, o banco público do ECAD.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/politica-de-privacidade.html",
+  "pagina_original": "politica-de-privacidade.html",
+  "slug": "/politica-de-privacidade",
+  "titulo": "Política de privacidade · ASSIM",
+  "descricao": "Política de privacidade e tratamento de dados pessoais da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/quem-somos.html",
+  "pagina_original": "quem-somos.html",
+  "slug": "/quem-somos",
+  "titulo": "Quem somos · ASSIM",
+  "descricao": "A história da ASSIM, fundada por Elis Regina em 1978, sua missão, valores e diretoria.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/regulamento-de-distribuicao.html",
+  "pagina_original": "regulamento-de-distribuicao.html",
+  "slug": "/regulamento-de-distribuicao",
+  "titulo": "Regulamento de distribuição · ASSIM",
+  "descricao": "Regulamento de distribuição da ASSIM: definições, cadastro, distribuição dos direitos de autor e conexos e normas gerais de cadastro de obras e fonogramas (Anexo I).",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/relatorio-anual.html",
+  "pagina_original": "relatorio-anual.html",
+  "slug": "/relatorio-anual",
+  "titulo": "Relatório anual 2025 · ASSIM",
+  "descricao": "Arrecadação, filiados, obras, fonogramas e royalties internacionais da ASSIM em 2025.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/relatorio-de-atividades-2023.html",
+  "pagina_original": "relatorio-de-atividades-2023.html",
+  "slug": "/relatorio-de-atividades-2023",
+  "titulo": "Relatório de atividades 2023 · ASSIM",
+  "descricao": "Relatório anual de atividades da ASSIM de 2023: atividades, números operacionais, desempenho por segmento e por mês, relatório gerencial, rubricas e repasses internacionais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/relatorio-de-atividades-2024.html",
+  "pagina_original": "relatorio-de-atividades-2024.html",
+  "slug": "/relatorio-de-atividades-2024",
+  "titulo": "Relatório de atividades 2024 · ASSIM",
+  "descricao": "Relatório anual de atividades da ASSIM de 2024: atividades estratégicas, operacionais e administrativas, filiados, repertório, desempenho e resultados internacionais.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/termos-de-uso.html",
+  "pagina_original": "termos-de-uso.html",
+  "slug": "/termos-de-uso",
+  "titulo": "Termos de uso · ASSIM",
+  "descricao": "Termos de uso do site da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/trabalhe-conosco.html",
+  "pagina_original": "trabalhe-conosco.html",
+  "slug": "/trabalhe-conosco",
+  "titulo": "Trabalhe com a gente · ASSIM",
+  "descricao": "Vagas e oportunidades para trabalhar na ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ },
+ {
+  "arquivo": "paginas/transparencia.html",
+  "pagina_original": "transparencia.html",
+  "slug": "/transparencia",
+  "titulo": "Transparência e compliance · ASSIM",
+  "descricao": "Relatórios, atas, estatuto e regulamentos: a prestação de contas da ASSIM.",
+  "tipo": "estática",
+  "fundo_cinza": false
+ }
+]

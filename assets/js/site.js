@@ -15,7 +15,14 @@
     burger && burger.setAttribute('aria-label', EN ? (open ? 'Close menu' : 'Open menu') : (open ? 'Fechar menu' : 'Abrir menu'));
   };
   burger && burger.addEventListener('click', () => setMenu(header.dataset.menu !== 'open'));
-  window.addEventListener('resize', () => { if (window.innerWidth > 1100) setMenu(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 991) setMenu(false); });
+
+  /* Current page: the shared header and footer carry no page-specific markup */
+  const here = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
+  const target = a => (a.getAttribute('href') || '').split('#')[0].replace(/^(\.\.\/|\.\/|\/)+/, '').replace(/\.html$/, '') || 'index';
+  $$('header[data-hdr] a[href], footer.as-footer a[href]').forEach(a => {
+    if (!a.hasAttribute('target') && !a.getAttribute('href').includes('#') && target(a) === here) a.setAttribute('aria-current', 'page');
+  });
 
   /* Language toggle: Portuguese pages live at the root, English copies in /en/ */
   $$('.as-toggle').forEach(t => $$('button', t).forEach(b => b.addEventListener('click', () => {
@@ -72,6 +79,9 @@
     const empty = $('[data-empty]', root);
     const q = $('[data-search]', root);
     const chips = $$('[data-filter]', root);
+    const more = $('[data-more]', root);
+    const size = +root.dataset.page || 0, step = +root.dataset.step || size;
+    let limit = size;
     let cat = 'todos';
     const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
     const apply = () => {
@@ -80,22 +90,28 @@
       items.forEach(it => {
         const okCat = cat === 'todos' || (it.dataset.tags || '').split(' ').includes(cat);
         const okQ = !term || norm(it.dataset.text || it.textContent).includes(term);
-        it.hidden = !(okCat && okQ);
-        if (!it.hidden) shown++;
+        const okAll = !(cat === 'todos' && it.hasAttribute('data-not-all'));
+        const ok = okCat && okQ && okAll;
+        if (ok) shown++;
+        it.hidden = !ok || (size > 0 && shown > limit);
       });
+      if (more) more.hidden = !(size > 0 && shown > limit);
       groups.forEach(g => { g.hidden = !$$('[data-item]', g).some(i => !i.hidden); });
       if (empty) { empty.hidden = shown > 0; const t = $('[data-term]', empty); t && (t.textContent = q ? q.value.trim() : ''); }
     };
     chips.forEach(c => c.addEventListener('click', () => {
       cat = c.dataset.filter;
+      limit = size;
       chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
       apply();
     }));
     q && q.addEventListener('input', apply);
+    more && more.addEventListener('click', () => { limit += step; apply(); });
+    if (size) apply();
   });
 
   /* FAQ accordion — one open at a time */
-  $$('.as-faq').forEach(list => {
+  $$('.as-faq, [data-faq]').forEach(list => {
     const qs = $$('.as-faq__q', list);
     const set = (btn, open) => {
       btn.setAttribute('aria-expanded', String(open));
@@ -107,6 +123,39 @@
       qs.forEach(x => set(x, false)); set(b, open);
     }));
   });
+
+  /* Home: horizontal row that scrolls with the page ([data-hscroll] > [data-hscroll-sticky] > [data-hscroll-row]) */
+  $$('[data-hscroll]').forEach(hs => {
+    const row = $('[data-hscroll-row]', hs), st = $('[data-hscroll-sticky]', hs);
+    if (!row || !st) return;
+    let raf = 0;
+    const upd = () => {
+      const total = hs.offsetHeight - window.innerHeight;
+      const p = total > 0 ? Math.min(1, Math.max(0, -hs.getBoundingClientRect().top / total)) : 0;
+      row.style.transform = 'translateX(' + (-Math.max(0, row.scrollWidth - st.clientWidth) * p) + 'px)';
+    };
+    const on = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(upd); };
+    window.addEventListener('scroll', on, { passive: true });
+    window.addEventListener('resize', on);
+    upd();
+  });
+
+  /* Home: the hero video stays still for people who prefer reduced motion */
+  $$('video[data-hero-video]').forEach(v => {
+    if (reduce) { v.autoplay = false; v.pause(); }
+    else { v.muted = true; v.play && v.play().catch(() => {}); }
+  });
+
+  /* Painel: next payout date (the 25th of each month) */
+  const mes = $('[data-repasse-mes]'), falta = $('[data-repasse-faltam]');
+  if (mes || falta) {
+    const now = new Date();
+    const alvo = new Date(now.getFullYear(), now.getMonth() + (now.getDate() > 25 ? 1 : 0), 25);
+    const dias = Math.round((alvo - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+    if (mes) mes.textContent = alvo.toLocaleString(EN ? 'en-US' : 'pt-BR', { month: 'long' });
+    if (falta) falta.textContent = EN ? (dias === 0 ? 'It’s today' : dias === 1 ? '1 day to go' : dias + ' days to go')
+      : (dias === 0 ? 'É hoje' : dias === 1 ? 'Falta 1 dia' : 'Faltam ' + dias + ' dias');
+  }
 
   /* Chart tooltips */
   const tip = document.createElement('div'); tip.className = 'tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);

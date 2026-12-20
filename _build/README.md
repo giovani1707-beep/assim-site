@@ -26,3 +26,32 @@ Todos podem rodar de novo sem duplicar nada. Depois de qualquer um, rode `python
 - `nav_v1.py`: submenu de Legislação (Compliance, Transparência, Atas), links do rodapé, ícone do WhatsApp das páginas estáticas, "MinC" → "Ministério da Cultura" (`minc.py`) e card "Compliance e transparência" em Legislação. Ordem: `compliance_antigo.py` → `nav_v1.py` → `i18n_build.py`.
 - `docs_v2.py` também remove, ao gravar, o "FIM DESTE DOCUMENTO" e o bloco de assinatura com dados de contato do relatório 2024 (lista `REMOVE`).
 - `data/extra_en.tsv`: traduções novas (pt TAB en), lidas pelo `i18n_build.py`.
+
+## Preparação para o Webflow (dez/2026)
+
+As quatro páginas que eram pacotes do Claude Design (`index.html`, `blog.html`, `blog-post.html`,
+`painel.html`, e as cópias em `/en`) agora são HTML estático. Os pacotes ficam como fonte em
+`originais/bundles/` (e `originais/bundles/en/`); `bundle_io.py` redireciona para lá, então os
+scripts antigos que editam esses pacotes continuam funcionando.
+
+Ordem completa do build (rodar da raiz do repositório, com `python3 -m http.server 8765` ligado):
+
+```
+python3 _build/compliance_antigo.py
+python3 _build/nav_v1.py
+python3 _build/i18n_build.py
+python3 _build/unbundle.py
+python3 _build/webflow_prep.py
+```
+
+- `unbundle.py` + `unbundle_render.js`: renderiza cada pacote no Chromium com todos os estados
+  (todas as respostas do FAQ, todos os posts, a mensagem de busca vazia), tira os atributos do
+  motor, troca `style-hover` por classes `h-…`, grava as imagens em `assets/` e a fonte Inter em
+  `assets/fonts/`, e monta a página com o cabeçalho, rodapé, WhatsApp e modal de `faq.html`.
+- `estilos.py`: transforma `style="..."` em classes `x-…` (o registro fica em `data/estilos.json`).
+- `css/legacy.css`: as regras que só existiam dentro dos pacotes (celular da home, painel etc.).
+  `css/legacy-fonts.css` é gerado por `unbundle.py`.
+- `webflow_prep.py`: CNPJ e Spotify do rodapé, estilos inline → classes, componentes iguais em
+  todas as páginas (copiados de `faq.html` / `en/faq.html`, sem `aria-current`), CSS com só os
+  breakpoints 991/767/479, e a pasta `webflow/` (ver `docs/webflow-README.md`).
+- `cssparse.py`: divisor simples de CSS usado pelos scripts acima.

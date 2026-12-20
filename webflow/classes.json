@@ -1,0 +1,4247 @@
+{
+ "arrow": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "artists": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-artist": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-artist__links": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-artist__name": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-artist__photo": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-artist__text": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "as-btn": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html",
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-btn--blue": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html"
+  ]
+ },
+ "as-btn--dark": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html",
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-btn--ghost": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-btn--icon-end": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-btn--outline": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html"
+  ]
+ },
+ "as-btn--white": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "as-card": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-card--blue": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-card--green-soft": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-card--orange": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-card__text": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-card__title": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "as-chip": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-chip--eyebrow": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-chip--tag": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/quem-somos.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-display": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-fab": {
+  "no_css": true,
+  "usada_em": [
+   "components/whatsapp.html"
+  ]
+ },
+ "as-faq": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "as-faq__a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "as-faq__item": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "as-faq__q": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/home.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "as-footer": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__bar": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__col": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__col--blue": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__col--gray": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__col--green": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__col--orange": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__cols": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-footer__logo": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "as-header": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-header__actions": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-header__brand": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-header__group": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-legacy": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html",
+   "paginas/painel.html"
+  ]
+ },
+ "as-modal": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-modal__close": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-modal__options": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-modal__p": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-modal__q": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-nav": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-nav__item": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-nav__panel": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-nav__sub": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-option": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-option--pf": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-option--pj": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-option--prod": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-quick": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-row": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-row__label": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-row__note": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-row__text": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-scrim": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html"
+  ]
+ },
+ "as-search": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html"
+  ]
+ },
+ "as-service": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-service__desc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-service__head": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-service__list": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-service__title": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "as-stat": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/direito-autoral.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "as-stats": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/direito-autoral.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "as-toggle": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-toggle__pill": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "as-toggle__track": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "body": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "caption": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "cards3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/direito-autoral.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "channel": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "channels": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "checklist": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html"
+  ]
+ },
+ "checklist--big": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/liberacao-de-shows.html"
+  ]
+ },
+ "chips": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "col": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "col__bar": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "col__v": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "cols": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "cols-x": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "crumbs": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/estatuto-social.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "display-n": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "diverge": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "diverge__axis": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "diverge__bar": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "diverge__bar--down": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "diverge__bar--up": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "diverge__v": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "doc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc--normas": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "doc__art": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__body": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__card": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__cards": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__fig": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/manual-do-sisrc.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__h": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__h3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__h4": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__hsub": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/estatuto-social.html",
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__item": {
+  "no_css": false,
+  "usada_em": [
+   "paginas/estatuto-social.html",
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__item--1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/estatuto-social.html",
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__item--2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/estatuto-social.html",
+   "paginas/regulamento-de-distribuicao.html"
+  ]
+ },
+ "doc__list": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__more": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html"
+  ]
+ },
+ "doc__quote": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html"
+  ]
+ },
+ "doc__stats": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "doc__toc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "empty": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html"
+  ]
+ },
+ "fab-wrap": {
+  "no_css": true,
+  "usada_em": [
+   "components/whatsapp.html"
+  ]
+ },
+ "faq-box": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "faq-group": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/faq.html"
+  ]
+ },
+ "faq-groups": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/faq.html"
+  ]
+ },
+ "feature": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "feature__media": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "feature__text": {
+  "no_css": false,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "field": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html"
+  ]
+ },
+ "field--full": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html"
+  ]
+ },
+ "form": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html"
+  ]
+ },
+ "h-0bb8b7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-1aa6e2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "h-20ec89": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "h-3382f8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-34409f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-491928": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "h-4f0bf3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-53674e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-7515ea": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "h-89eb25": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-b1f89e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "h-ba0a3b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "h-c1fee3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "h-d41b97": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "h1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "h2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "h3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html"
+  ]
+ },
+ "hbar": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hbar__fill": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hbar__label": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hbar__track": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hbar__value": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hbars": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "hero": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "hero--painel": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "hero__card": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "hero__side": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "join": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "lead": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "legend": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "month": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "month__m": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "month__now": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "months": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "muted": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/contato.html",
+   "paginas/estatuto-social.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "names": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html"
+  ]
+ },
+ "norma": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "norma__exc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "norma__list": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "norma__sub": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "norma__sublist": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "normas": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "notice": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/liberacao-de-shows.html"
+  ]
+ },
+ "notice__t": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html"
+  ]
+ },
+ "num": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "obr": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "obr__go": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "obr__t": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "obrs": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "office": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html"
+  ]
+ },
+ "offices": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html"
+  ]
+ },
+ "on-blue-soft": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "on-green": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "on-green-soft": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/trabalhe-conosco.html"
+  ]
+ },
+ "on-orange-soft": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "on-page": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "on-sunken": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/termos-de-uso.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "panel": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "panel__title": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "pending": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/canal-de-denuncias.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html"
+  ]
+ },
+ "pending--page": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/canal-de-denuncias.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html"
+  ]
+ },
+ "people": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "person": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "person__name": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "person__role": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "prose": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "quote": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "report-section": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "report-section__n": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "row-between": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "section": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "services": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "site-footer": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "site-footer-wrap": {
+  "no_css": false,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "site-header": {
+  "no_css": true,
+  "usada_em": [
+   "components/header.html"
+  ]
+ },
+ "small": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/estatuto-social.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "split": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "stack": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html",
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "stack-6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "stackbar": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "stats-band": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "step": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "step__n": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "step__t": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "steps": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "subnav": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "sys-status": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "sys-status__dot": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "table": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "table-wrap": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "tl": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "tl__body": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "tl__item": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "tl__title": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "tl__year": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "toc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "toolbar": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html"
+  ]
+ },
+ "wrap": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html",
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/canal-de-denuncias.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/estatuto-social.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/politica-de-privacidade.html",
+   "paginas/quem-somos.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-anual.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-007d63": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-0178f9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-02aade": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-03a264": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-03e65e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-043d46": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-052449": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-05463d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-07f590": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/canal-de-denuncias.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/termos-de-uso.html",
+   "paginas/trabalhe-conosco.html"
+  ]
+ },
+ "x-0802d1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-088f2a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-08905f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-09045a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-09dd60": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-0a46a5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-0b176c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-0b5202": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html",
+   "paginas/painel.html"
+  ]
+ },
+ "x-0bd1aa": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-0be207": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-0c51ea": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-0cdc43": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-0d7114": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-0eb206": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "x-11e813": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-12278b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-123ea8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/estatuto-social.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "x-131c2d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-135c04": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-140993": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-1579a5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-15c6ac": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-16db3c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-17246a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-18889c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-18c1f5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-1912ef": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-199a01": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-1b68d5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-1c244e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-1cb898": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-1ccc26": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-1cd123": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-1d3092": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-1f813a": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "x-1fcf0a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-2001e0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-204fed": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-226d1a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-22716a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-229f5c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-245bd4": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-269acf": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-27ebcb": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "x-28ad24": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-292042": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-2af300": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-2bf3ea": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-2d022b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-2d1598": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-2ec495": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-30896e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-30f430": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-31415b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-31605e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3206ac": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-33321d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html",
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-354e5b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-355942": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-3633d3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-368442": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-371683": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/quem-somos.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-37401e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3961c7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-397b36": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3aeeda": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-3b030f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3c6eaf": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3c7d0e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3d1f89": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-3d2d3a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-3d569c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-3e4a7b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-3e66d7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-40494f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-41d00b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-420e40": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-42409a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-425f20": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-42faff": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-430b20": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-433f54": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-444538": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-4464b8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-468884": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-46bf97": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-46fd5f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-4712e3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-472a5c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-47e5cc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-48b09e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-4af19a": {
+  "no_css": true,
+  "usada_em": [
+   "components/footer.html"
+  ]
+ },
+ "x-4bbdb0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-4bd312": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-4be662": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-4de99d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/manual-do-sisrc.html",
+   "paginas/politica-de-privacidade.html"
+  ]
+ },
+ "x-4df0d3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-4e1dab": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-4eb1f7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-50fb98": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-533fed": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-53c23c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-5413dc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-54bd65": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-561612": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-578c7a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "x-57f291": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-58c6a2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-598951": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-5bcd7a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html"
+  ]
+ },
+ "x-5c22c2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-5c2807": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-5ce24c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-5d6eab": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-5da81a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-5e029f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-613236": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html",
+   "paginas/painel.html"
+  ]
+ },
+ "x-63441d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-647324": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-65b326": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-6658e6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-67d9ae": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-6879fc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-6ad9ad": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-6aeccc": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-6da148": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-6e60eb": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-6f3ff9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-710d05": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-7378a5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-7391fe": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-73ca91": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "x-74f0aa": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-761148": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-768dd1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-773609": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-77c415": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-77e4d2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-77fcab": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-78c6c6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-78ff6d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-79680c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-799db1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-79ae14": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-79dfa3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-7a1cc9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-7a28a8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-7c06a5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-7c262e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-7cec74": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-7d2631": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-7d5f05": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-7d9d80": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-7ecbd1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-7f6722": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-7faac7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-803358": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-80daec": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-814e6e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-818073": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-82019b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-8362ed": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-837792": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-83c9b5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-8475c8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-851b72": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-876123": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-881d04": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-887691": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-8877e9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-898dfe": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-8ac793": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-8b320b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-8c2c3d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-8cffaa": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-8df72b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-902c8c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-9080a5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-90b4d2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-91d5f7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-93aa4f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-94b698": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-9537a6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-96b63d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-96f2c9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-96f56b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-970d55": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-984cf7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/pesquisa-de-obras.html"
+  ]
+ },
+ "x-99c024": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-9a2f60": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-9a317d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-9b4ff7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-9cfdb5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-9ec033": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-9f4674": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-9f8a9f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-a0496a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-a06e80": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-a157cd": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-a1ae42": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html",
+   "paginas/atas.html",
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/compliance.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-a22fe9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-a3ac17": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-a3d1cf": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-a40e09": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-a5b2f3": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-a5d66a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-a67285": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-a9c0b4": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-aa2652": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-ab3ffe": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-ad67f1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-ad8888": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-adea15": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-aff3e4": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b05172": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-b07d7b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-b0a876": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b12827": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-b2a9ac": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b2d2ca": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-b56aea": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "x-b6b9c1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-b74ec0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b7afb6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-b847b5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-b85472": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b85d05": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance-2020.html",
+   "paginas/compliance-2021.html",
+   "paginas/estatuto-social.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/regulamento-de-distribuicao.html",
+   "paginas/relatorio-de-atividades-2023.html",
+   "paginas/relatorio-de-atividades-2024.html"
+  ]
+ },
+ "x-b8e461": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b91e8c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html"
+  ]
+ },
+ "x-b986b2": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-b9fd24": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-bb3766": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-bb5495": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "x-bc0f40": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-bccaac": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-bfae10": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-bfbe71": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-c04473": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-c0d0a0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-c2459c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-c5f535": {
+  "no_css": true,
+  "usada_em": [
+   "components/filiacao.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html"
+  ]
+ },
+ "x-c6dc58": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-c6f9b8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-c6fd5e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-ca31f7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-cbede0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-ce053c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-cea31e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-cf398f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html"
+  ]
+ },
+ "x-d03c22": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-de-obras.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-d0ba01": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d1f589": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-d203f1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d288a9": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-d2907d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-d29705": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d32ace": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d4216a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d43fc5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-d4bddd": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-d773b0": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-d87b9a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-da3a4b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-dc519d": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/contato.html",
+   "paginas/direito-autoral.html",
+   "paginas/faq.html",
+   "paginas/legislacao.html",
+   "paginas/pesquisa-de-obras.html",
+   "paginas/quem-somos.html",
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-dd741f": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-de2fa1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-de38a6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-de51bf": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-de9741": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-df0813": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-e0efe8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e104da": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e183f5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e208ed": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e2cf52": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e33bc8": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/liberacao-de-shows.html"
+  ]
+ },
+ "x-e35439": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e3a6ec": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/quem-somos.html"
+  ]
+ },
+ "x-e3e856": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e55420": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e58bb7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e64225": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e6452a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e792dd": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-e79a41": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-e89723": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e91402": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-e9ee79": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-ea19f6": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-eaaa46": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-eaabcf": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-eb47c1": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-eb4c19": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-eb8049": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-eb9511": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html",
+   "paginas/blog.html",
+   "paginas/home.html"
+  ]
+ },
+ "x-ed4602": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-ede6d4": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-f1c23a": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-f2a000": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-f3226e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-f3d040": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-f43fec": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html"
+  ]
+ },
+ "x-f49d2e": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-f586fa": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/associados.html"
+  ]
+ },
+ "x-f60139": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-f61ed5": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/cadastro-audiovisual.html",
+   "paginas/cadastro-de-fonogramas.html",
+   "paginas/cadastro-de-obras.html",
+   "paginas/contato.html",
+   "paginas/cronograma-de-repasses.html",
+   "paginas/isrc-de-agregadora.html",
+   "paginas/liberacao-de-shows.html",
+   "paginas/manual-do-sisrc.html",
+   "paginas/normas-gerais-de-cadastro.html"
+  ]
+ },
+ "x-f6fd28": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog-post.html"
+  ]
+ },
+ "x-f8b822": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/painel.html"
+  ]
+ },
+ "x-fb9ba7": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/compliance.html",
+   "paginas/transparencia.html"
+  ]
+ },
+ "x-fc04ce": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ },
+ "x-fd268b": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/relatorio-anual.html"
+  ]
+ },
+ "x-fd291c": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/blog.html",
+   "paginas/home.html",
+   "paginas/painel.html"
+  ]
+ },
+ "x-fd3639": {
+  "no_css": true,
+  "usada_em": [
+   "paginas/home.html"
+  ]
+ }
+}

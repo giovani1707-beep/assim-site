@@ -311,7 +311,7 @@ ATAS_LINK = ('<section class="section" id="atas" style="padding-top:0;scroll-mar
 def transparencia():
     p = os.path.join(SITE, "transparencia.html")
     s = open(p, encoding="utf-8").read()
-    i = s.index('<section class="section" id="atas"')
+    i = re.search(r'<section class="section[^"]*" id="atas"', s).start()
     j = s.index("</section>", i)
     s = s[:i] + ATAS_LINK + s[j:]
     s = s.replace('href="#atas"', 'href="atas.html"')

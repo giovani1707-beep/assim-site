@@ -1,0 +1,42 @@
+/* Páginas que vieram do Claude Design (home, blog, post do blog, painel).
+   Regras que existiam só dentro desses arquivos, agora no CSS global.
+   Os breakpoints são convertidos para os do Webflow por webflow_prep.py. */
+/* hidden precisa vencer as classes geradas (que usam !important, como o style inline que substituem) */
+[hidden] { display: none !important; }
+.frame--grey { background: rgb(245,245,245); }
+.as-legacy { font-family: 'Stack Sans Text', Helvetica, Arial, sans-serif; color: #161616; }
+.as-legacy a { color: #161616; text-decoration: none; }
+.as-legacy a:hover { color: #1694D2; }
+.as-legacy input[type="search"]::placeholder { color: rgb(22,22,22); opacity: 1; }
+@media (max-width: 760px) {
+  section[data-screen-label]:not([data-ben-section]):not([data-hscroll]) { padding-left: 16px !important; padding-right: 16px !important; }
+  section[data-screen-label] h1 { font-size: 36px !important; line-height: 40px !important; letter-spacing: -1px !important; }
+  section[data-screen-label] h2 { font-size: 32px !important; line-height: 36px !important; }
+  section[data-screen-label="Hero"] h1 svg { width: 40px; height: 40px; }
+  section[data-screen-label="Hero"] p { font-size: 18px !important; line-height: 26px !important; }
+  [data-hero-card] { padding: 24px !important; }
+  [data-hero-cta] { height: 72px !important; padding: 12px 24px !important; }
+  [data-hero-cta] span { font-size: 20px !important; }
+  [data-hero-img] { height: 300px !important; flex-basis: 100% !important; }
+  [data-ben-section] { padding: 56px 16px !important; }
+  [data-ben-wrap] { flex-direction: column !important; align-items: stretch !important; gap: 24px !important; }
+  [data-ben-wrap] > * { flex: none !important; }
+  [data-ben-wrap] h2 { font-size: 34px !important; line-height: 38px !important; }
+  [data-ben-grid] { grid-template-columns: 1fr !important; }
+  [data-ben-item] { padding: 20px !important; }
+  [data-news-row] { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: 88%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
+  [data-news-row] > * { scroll-snap-align: start; min-height: 0 !important; padding: 8px !important; gap: 12px !important; }
+  [data-news-row] > a > div:first-child { width: 88px !important; }
+  [data-news-row] > a > img { display: none !important; }
+  [data-news-row] > a > div:nth-child(2) > span:first-child { white-space: nowrap; align-self: flex-start; }
+  [data-news-row] > a > div:nth-child(2) > span:nth-child(2) { font-size: 17px !important; line-height: 20px !important; }
+  section[data-screen-label="Números"] { padding-top: 40px !important; padding-bottom: 40px !important; }
+  section[data-screen-label="Já é associado"] { padding-top: 56px !important; padding-bottom: 56px !important; }
+  section[data-screen-label="Painel"] > div > div { padding: 24px !important; min-width: 0 !important; }
+  [data-hscroll-sticky] > div:first-child { padding: 8px 16px !important; }
+  [data-hscroll-row] { padding: 0 16px !important; }
+  [data-hscroll-row] > div { flex-basis: 280px !important; height: 360px !important; }
+}
+@media (max-width: 900px) {
+  [data-ben-item] { padding: 20px !important; }
+}
