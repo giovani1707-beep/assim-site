@@ -7,3 +7,16 @@ Scripts em Python 3 que montaram e ajustaram as páginas do site. Rodar a partir
 - `shell.py`, `bundle_io.py`: funções de apoio (estrutura das páginas e leitura das páginas do Claude Design).
 - `pages3.py`, `normas_parse.py`, `fix_links.py`, `tweaks.py`: criação das páginas e ajustes de menu e links.
 - `hero_blue.py`, `hero_v2.py`: banner da Home. Já foram aplicados. Eles leem a pasta `Logo`, que fica no Drive e não está neste repositório.
+
+## Scripts adicionados na nuvem (dez/2026)
+
+Todos podem rodar de novo sem duplicar nada. Depois de qualquer um, rode `python3 _build/i18n_build.py`.
+
+- `hero_video.py`: vídeo no banner da Home (`assets/video/hero-{desktop,mobile}.mp4`).
+- `associados_v2.py`: grade de `associados.html` a partir de `data/associados.tsv` e das fotos em `originais/associados/`.
+- `home_artistas.py`: carrossel "Quem está com a ASSIM" com os artistas `home=sim`.
+- `compliance_v2.py`: blocos de compliance em `transparencia.html`.
+- `home_v3.py`: 48 anos, Membro CISAC, faixa verde de benefícios sem rolagem, "Últimas notícias" logo após os números.
+- `pdfs_v1.py`: troca os PDFs de orientação por conteúdo do site (regras → Normas; Manual do SISRC → `manual-do-sisrc.html`, com telas em `assets/img/sisrc/`; roteiro de show → `liberacao-de-shows.html#roteiro`).
+- `status_sistema.py`: bloco "Status do sistema" em `cronograma-de-repasses.html`. Para ativar, edite `STATUS_SISTEMA` na página (`configurado: true` e os períodos fechados em AAAA-MM-DD).
+- `data/extra_en.tsv`: traduções novas (pt TAB en), lidas pelo `i18n_build.py`.

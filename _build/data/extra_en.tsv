@@ -30,3 +30,138 @@ Titulares não localizados	Rights holders not located
 Titularidade não identificada	Unidentified ownership
 Valores cobrados por tipo de usuário, formas de cálculo e critérios de cobrança.	Amounts charged by type of user, calculation methods and collection criteria.
 Valores enviados e recebidos de entidades estrangeiras: origem, critérios, prazos e taxas de administração.	Amounts sent to and received from foreign societies: origin, criteria, deadlines and administration fees.
+# pdfs_v1, status_sistema, home_v3
+48 anos	48 years
+confederação internacional de sociedades de autores	international confederation of societies of authors and composers
+Últimas notícias	Latest news
+Como pedir o cadastro de fonogramas	How to request sound recording registration
+Como pedir o cadastro de obras	How to request work registration
+Passo a passo, com as telas	Step by step, with screenshots
+Programa, manual, modelos e regras.	Software, manual, templates and rules.
+Solicitações fora do formato são devolvidas. Confira as <a href="normas-gerais-de-cadastro.html#fonogramas">regras de cadastro de fonogramas</a> antes de enviar.	Requests outside the format are returned. Check the <a href="normas-gerais-de-cadastro.html#fonogramas">sound recording registration rules</a> before sending.
+Status do sistema	System status
+Em breve	Coming soon
+Aqui você vai ver se o sistema está aberto ou fechado para alterações em cada período.	Here you will see whether the system is open or closed for changes in each period.
+Sistema aberto para alterações	System open for changes
+Sistema fechado para alterações	System closed for changes
+Próximo fechamento: de	Next closing: from
+Fechado de	Closed from
+a	to
+. Os pedidos de alteração voltam a ser aceitos depois desse período.	. Change requests are accepted again after this period.
+Passo a passo no site do ECAD	Step by step on the ECAD website
+Como enviar o roteiro do show	How to send the show setlist
+O roteiro musical (a lista das músicas tocadas) é enviado direto no site do ECAD. Veja o passo a passo.	The setlist (the list of songs played) is sent directly on the ECAD website. Here is how.
+No site do ECAD (<a href="https://www.ecad.org.br/" target="_blank" rel="noopener">www.ecad.org.br</a>), clique em <b>Eu uso música</b>.	On the ECAD website (<a href="https://www.ecad.org.br/" target="_blank" rel="noopener">www.ecad.org.br</a>), click <b>Eu uso música</b> (I use music).
+Clique em <b>Serviços ao cliente</b>.	Click <b>Serviços ao cliente</b> (Customer services).
+Clique em <b>Show/Eventos</b>.	Click <b>Show/Eventos</b> (Shows/Events).
+Se ainda não tem o formulário padrão, faça o download, preencha todos os campos com as informações pedidas e clique em <b>Envie sua programação musical</b>.	If you don't have the standard form yet, download it, fill in every field with the requested information and click <b>Envie sua programação musical</b> (Send your music programming).
+Entre com o CPF ou CNPJ do responsável pelo licenciamento cadastrado no ECAD. Por segurança, o acesso é autenticado.	Log in with the CPF or CNPJ of the person responsible for the license registered with ECAD. For security, access is authenticated.
+Digite a senha de acesso e clique em <b>OK</b>. Se não tem senha ou esqueceu, clique em <b>Solicitar senha / Esqueci senha</b>: as orientações chegam no e-mail cadastrado no ECAD.	Enter your password and click <b>OK</b>. If you don't have a password or forgot it, click <b>Solicitar senha / Esqueci senha</b> (Request password / Forgot password): instructions are sent to the e-mail registered with ECAD.
+Clique em <b>Envio de programação musical</b>.	Click <b>Envio de programação musical</b> (Music programming submission).
+Selecione a opção <b>Show</b>.	Select the <b>Show</b> option.
+Preencha todos os campos, faça o upload do roteiro musical em <b>Procurar</b> e clique em <b>Enviar</b>.	Fill in every field, upload the setlist with <b>Procurar</b> (Browse) and click <b>Enviar</b> (Send).
+Pronto. O comprovante de envio da programação musical chega por e-mail.	Done. The submission receipt is sent to you by e-mail.
+Passo a passo baseado no tutorial do ECAD de 2020. Se alguma tela do site do ECAD estiver diferente, fale com a gente em <a href="mailto:show@assim.org.br">show@assim.org.br</a>.	Based on ECAD's 2020 tutorial. If any screen on the ECAD website looks different, write to us at <a href="mailto:show@assim.org.br">show@assim.org.br</a>.
+Manual do SISRC · ASSIM	SISRC manual · ASSIM
+1. Objetivo	1. Purpose
+Instalação	Installation
+2.1 Sociedades	2.1 Societies
+2.2 Titulares	2.2 Rights holders
+2.3 Coletivos	2.3 Groups
+2.4 Obras	2.4 Works
+2.5 Pout-pourri	2.5 Medleys
+2.6 Fonogramas	2.6 Sound recordings
+3. Relatórios	3. Reports
+4. Migração de dados	4. Data migration
+5. Administração	5. Administration
+Baixar a atualização do SISRC (2.0.06)	Download the SISRC update (2.0.06)
+Baseado no manual do SISRC for Windows, versão 2.0 (30/04/2004). As telas são do manual original.	Based on the SISRC for Windows manual, version 2.0 (04/30/2004). The screenshots come from the original manual, in Portuguese.
+Passo a passo do SISRC for Windows, o programa que gera o ISRC dos seus fonogramas: cadastros, relatórios, migração de dados e administração.	Step-by-step guide to SISRC for Windows, the software that generates the ISRC of your sound recordings: registrations, reports, data migration and administration.
+Passo a passo do SISRC for Windows, o programa que gera o ISRC dos fonogramas: cadastros, relatórios, migração de dados e administração.	Step-by-step guide to SISRC for Windows, the software that generates the ISRC of sound recordings: registrations, reports, data migration and administration.
+Lançou pela agregadora? O ISRC gerado por ela também é aceito para cadastro no ECAD.	Released through a distributor? The ISRC it generated is also accepted for registration with ECAD.
+O SISRC for Windows gera automaticamente o ISRC (International Standard Recording Code, o Código Internacional de Normatização de Gravações) dos fonogramas produzidos pelos produtores fonográficos. O ISRC é um meio internacional de identificar gravações, tanto sonoras quanto audiovisuais.	SISRC for Windows automatically generates the ISRC (International Standard Recording Code) of the sound recordings made by phonogram producers. The ISRC is an international way to identify recordings, both audio and audiovisual.
+O programa tem módulos de cadastro para lançar todos os dados necessários para gerar o ISRC, além de ferramentas de manutenção, exportação de dados e relatórios padronizados.	The software has registration modules to enter all the data needed to generate the ISRC, plus tools for maintenance, data export and standard reports.
+Para instalar, clique duas vezes no arquivo <b>ISRC_WIN</b>. Ele será descompactado em <b>C:\</b>.	To install, double-click the <b>ISRC_WIN</b> file. It is unzipped to <b>C:\</b>.
+Depois, abra a pasta <b>ISRC_WIN</b> e clique duas vezes no arquivo <b>ISRC.EXE</b> para abrir o programa. Na tela inicial, clique em <b>Cadastros</b> para começar.	Then open the <b>ISRC_WIN</b> folder and double-click <b>ISRC.EXE</b> to open the software. On the start screen, click <b>Cadastros</b> (Registrations) to begin.
+Para identificar a sociedade, clique em <b>Cadastros › Sociedades Autorais</b>. O programa mostra o cadastro resumido das sociedades nacionais e estrangeiras.	To identify the society, click <b>Cadastros › Sociedades Autorais</b> (Copyright societies). The software shows a summary of Brazilian and foreign societies.
+Em <b>Cadastros</b>, clique em <b>Titular</b> para cadastrar autores, intérpretes, músicos, editores, subeditores e produtores fonográficos.	In <b>Cadastros</b>, click <b>Titular</b> (Rights holder) to register authors, performers, musicians, publishers, sub-publishers and phonogram producers.
+Clique em <b>Novo Registro</b> para incluir um titular. Em seguida, abre a tela para preencher os dados dele.	Click <b>Novo Registro</b> (New record) to add a rights holder. The screen to fill in their details opens next.
+Para incluir o endereço, clique em <b>Alterar Registro</b>. Isso libera os campos Endereço, Telefone e Contato. Clique em <b>Endereço</b>, depois em <b>Novo Registro</b>, preencha os dados e clique em <b>Gravar</b> para salvar.	To add the address, click <b>Alterar Registro</b> (Edit record). This enables the Address, Phone and Contact fields. Click <b>Endereço</b> (Address), then <b>Novo Registro</b>, fill in the details and click <b>Gravar</b> (Save).
+Guarda todos os tipos de coletivos e seus integrantes. Coletivos são bandas, grupos, duplas, trios etc.	Stores every kind of group and its members: bands, groups, duos, trios and so on.
+Em <b>Cadastros</b>, clique em <b>Coletivos</b>.	In <b>Cadastros</b>, click <b>Coletivos</b> (Groups).
+Clique em <b>Novo Registro</b> e preencha os dados.	Click <b>Novo Registro</b> and fill in the details.
+Guarda as obras musicais com todos os seus titulares autorais (autores, compositores, editores etc.).	Stores musical works with all their copyright holders (authors, composers, publishers and so on).
+Em <b>Cadastros</b>, clique em <b>Obras</b>.	In <b>Cadastros</b>, click <b>Obras</b> (Works).
+Clique em <b>Novo Registro</b> para incluir uma obra. Preencha o título, o subtítulo (se houver), a versão, o gênero e os demais campos, e clique em <b>Gravar</b>.	Click <b>Novo Registro</b> to add a work. Fill in the title, subtitle (if any), version, genre and the other fields, and click <b>Gravar</b>.
+Em seguida, abre a tela dos titulares da obra (autores e editores). Clique em <b>Novo Registro</b>, preencha os dados de cada titular e clique em <b>Gravar</b>.	The screen for the work's rights holders (authors and publishers) opens next. Click <b>Novo Registro</b>, fill in each rights holder's details and click <b>Gravar</b>.
+Guarda os pout-pourris: obras formadas por duas ou mais obras já existentes.	Stores medleys: works made of two or more existing works.
+Em <b>Cadastros</b>, clique em <b>Pout-Pourri</b>.	In <b>Cadastros</b>, click <b>Pout-Pourri</b> (Medley).
+Clique em <b>Novo Registro</b> para incluir os dados.	Click <b>Novo Registro</b> to enter the details.
+Guarda todas as gravações próprias que vão receber o ISRC e as gravações de terceiros que já têm ISRC. O fonograma é a fixação de uma obra ou de um pout-pourri já cadastrado e traz também os titulares conexos: intérpretes, músicos e produtores fonográficos.	Stores all your own recordings that will receive an ISRC and third-party recordings that already have one. A sound recording is the fixation of a registered work or medley, and it also lists the neighbouring rights holders: performers, musicians and phonogram producers.
+Em <b>Cadastros</b>, clique em <b>Fonogramas</b>.	In <b>Cadastros</b>, click <b>Fonogramas</b> (Sound recordings).
+Clique em <b>Novo Registro</b> para incluir um fonograma. Marque a opção <b>Copiar Titulares Conexos</b> para o programa copiar os titulares do fonograma selecionado.	Click <b>Novo Registro</b> to add a sound recording. Tick <b>Copiar Titulares Conexos</b> (Copy neighbouring rights holders) to copy the rights holders of the selected recording.
+Na tela seguinte, preencha os dados do fonograma. Depois, clique na lupa para identificar a obra.	On the next screen, fill in the recording's details. Then click the magnifying glass to identify the work.
+Na listagem de obras, clique em <b>Novo Registro</b> e em <b>Buscar</b> para selecionar a obra.	In the list of works, click <b>Novo Registro</b> and <b>Buscar</b> (Search) to select the work.
+Depois de gravar, abre a tela de titulares do fonograma, para incluir o produtor, os intérpretes e os músicos. Clique em <b>Novo Registro</b> e selecione cada titular conexo pelo ícone de busca.	After saving, the recording's rights holders screen opens, to add the producer, performers and musicians. Click <b>Novo Registro</b> and select each rights holder with the search icon.
+Clique em <b>Buscar</b> para trazer os dados dos titulares que já foram cadastrados.	Click <b>Buscar</b> to bring in the details of rights holders already registered.
+Impressão do formulário de gravação.	Printing the recording form.
+Clique em <b>Relatórios</b>.	Click <b>Relatórios</b> (Reports).
+Preencha o filtro de pesquisa e clique em <b>Pesquisar</b>. Quando encontrar o fonograma, clique duas vezes nele.	Fill in the search filter and click <b>Pesquisar</b> (Search). When you find the recording, double-click it.
+Para imprimir o relatório, clique no ícone de impressão.	To print the report, click the print icon.
+Escolha as opções de impressão e clique em <b>OK</b>.	Choose the print options and click <b>OK</b>.
+Se você usa o antigo SISRC para DOS, precisa migrar os dados para a versão para Windows.	If you use the old DOS version of SISRC, you need to migrate your data to the Windows version.
+Clique no menu <b>Ferramentas</b> e no submenu <b>Migração Dados SISRC</b>.	Click the <b>Ferramentas</b> (Tools) menu and the <b>Migração Dados SISRC</b> (SISRC data migration) submenu.
+Clique em <b>Caminho</b> e selecione de onde os dados serão migrados. O caminho deve ser <b>C:\SISRC\DADOS\</b>.	Click <b>Caminho</b> (Path) and select where the data will be migrated from. The path must be <b>C:\SISRC\DADOS\</b>.
+O menu <b>Administração</b> mostra para qual produtor fonográfico o SISRC for Windows está licenciado.	The <b>Administração</b> (Administration) menu shows which phonogram producer SISRC for Windows is licensed to.
+Tela inicial do SISRC	SISRC start screen
+Tela do SISRC: Tela inicial do SISRC	SISRC screen: SISRC start screen
+Menu Cadastros, opção Sociedades Autorais	Cadastros menu, Sociedades Autorais option
+Tela do SISRC: Menu Cadastros, opção Sociedades Autorais	SISRC screen: Cadastros menu, Sociedades Autorais option
+Menu Cadastros, opção Titular	Cadastros menu, Titular option
+Tela do SISRC: Menu Cadastros, opção Titular	SISRC screen: Cadastros menu, Titular option
+Cadastro de titulares	Rights holder registration
+Tela do SISRC: Cadastro de titulares	SISRC screen: Rights holder registration
+Dados do titular	Rights holder details
+Tela do SISRC: Dados do titular	SISRC screen: Rights holder details
+Endereço do titular	Rights holder address
+Tela do SISRC: Endereço do titular	SISRC screen: Rights holder address
+Menu Cadastros, opção Coletivos	Cadastros menu, Coletivos option
+Tela do SISRC: Menu Cadastros, opção Coletivos	SISRC screen: Cadastros menu, Coletivos option
+Cadastro de coletivos e integrantes	Groups and members registration
+Tela do SISRC: Cadastro de coletivos e integrantes	SISRC screen: Groups and members registration
+Menu Cadastros, opção Obras	Cadastros menu, Obras option
+Tela do SISRC: Menu Cadastros, opção Obras	SISRC screen: Cadastros menu, Obras option
+Dados da obra	Work details
+Tela do SISRC: Dados da obra	SISRC screen: Work details
+Titulares da obra	Work rights holders
+Tela do SISRC: Titulares da obra	SISRC screen: Work rights holders
+Menu Cadastros, opção Pout-Pourri	Cadastros menu, Pout-Pourri option
+Tela do SISRC: Menu Cadastros, opção Pout-Pourri	SISRC screen: Cadastros menu, Pout-Pourri option
+Cadastro de pout-pourri	Medley registration
+Tela do SISRC: Cadastro de pout-pourri	SISRC screen: Medley registration
+Menu Cadastros, opção Fonogramas	Cadastros menu, Fonogramas option
+Tela do SISRC: Menu Cadastros, opção Fonogramas	SISRC screen: Cadastros menu, Fonogramas option
+Cadastro de fonogramas	Sound recording registration
+Tela do SISRC: Cadastro de fonogramas	SISRC screen: Sound recording registration
+Dados do fonograma	Sound recording details
+Tela do SISRC: Dados do fonograma	SISRC screen: Sound recording details
+Listagem de obras	List of works
+Tela do SISRC: Listagem de obras	SISRC screen: List of works
+Titulares do fonograma	Sound recording rights holders
+Tela do SISRC: Titulares do fonograma	SISRC screen: Sound recording rights holders
+Listagem de titulares	List of rights holders
+Tela do SISRC: Listagem de titulares	SISRC screen: List of rights holders
+Menu Relatórios	Relatórios menu
+Tela do SISRC: Menu Relatórios	SISRC screen: Relatórios menu
+Pesquisa de fonogramas	Sound recording search
+Tela do SISRC: Pesquisa de fonogramas	SISRC screen: Sound recording search
+Visualização do relatório	Report preview
+Tela do SISRC: Visualização do relatório	SISRC screen: Report preview
+Opções de impressão	Print options
+Tela do SISRC: Opções de impressão	SISRC screen: Print options
+Migração de dados do SISRC	SISRC data migration
+Tela do SISRC: Migração de dados do SISRC	SISRC screen: SISRC data migration
+Seleção da pasta C:\SISRC\DADOS	Selecting the C:\SISRC\DADOS folder
+Tela do SISRC: Seleção da pasta C:\SISRC\DADOS	SISRC screen: Selecting the C:\SISRC\DADOS folder
+Tela de administração	Administration screen
+Tela do SISRC: Tela de administração	SISRC screen: Administration screen
