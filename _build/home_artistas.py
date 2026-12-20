@@ -1,7 +1,6 @@
-"""Home, "Quem está com a ASSIM" (2026-12-20): only associates who authorized the use of their image.
+"""Home, "Quem está com a ASSIM": the artists the client chose, in the order below (HOME).
 
-Reads data/associados.tsv and shows the rows with home = sim (the client's spreadsheet marks them
-"Autorizado"), in the spreadsheet order, with the same photo, crop and links as the Associados page.
+Reads data/associados.tsv and shows the rows named in HOME, in that order, with the same photo, crop and links as the Associados page.
 Photos are not embedded in the bundle: they load from assets/img/associados/ (../ on /en pages).
 The old embedded photos (r24 to r29) are removed from the bundle. Idempotent.
 Run associados_v2.py first (it writes the photos), then this, then i18n_build.py.
@@ -14,11 +13,13 @@ from bundle_io import unpack, pack
 from associados_v2 import slug
 
 OLD_IDS = ["r24", "r25", "r26", "r27", "r28", "r29"]
+# Chosen by the client on 2026-12-20, in this order.
+HOME = ["Joelma", "Claudio Infante", "Juno Moraes", "Kelpo Gils", "Samyra Show", "Thalma de Freitas", "Marcus Viana"]
 
 
 def main():
-    rows = [r for r in csv.DictReader(open(os.path.join(HERE, "data", "associados.tsv"), encoding="utf-8"), delimiter="\t")
-            if r.get("home", "").strip() == "sim"]
+    by_name = {r["nome"]: r for r in csv.DictReader(open(os.path.join(HERE, "data", "associados.tsv"), encoding="utf-8"), delimiter="\t")}
+    rows = [by_name[n] for n in HOME]
     items = ",\n".join(
         "        [%s, %s, %s, %s, %s]" % tuple(json.dumps(x, ensure_ascii=False) for x in
                                          (r["nome"], slug(r["nome"]), r["posicao"], r["spotify"].strip(), r["instagram"].strip()))

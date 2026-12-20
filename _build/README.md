@@ -14,8 +14,9 @@ Todos podem rodar de novo sem duplicar nada. Depois de qualquer um, rode `python
 
 - `hero_video.py`: vídeo no banner da Home (`assets/video/hero-{desktop,mobile}.mp4`).
 - `associados_v2.py`: grade de `associados.html` a partir de `data/associados.tsv` e das fotos em `originais/associados/`.
-- `home_artistas.py`: carrossel "Quem está com a ASSIM" com os artistas `home=sim`.
+- `home_artistas.py`: carrossel "Quem está com a ASSIM" com os artistas da lista `HOME`, nessa ordem.
 - `compliance_v2.py`: blocos de compliance em `transparencia.html`.
+- `home_v4.py`: "Últimas notícias" com só 3 posts, numa linha (no celular, rola para o lado).
 - `home_v3.py`: 48 anos, Membro CISAC, faixa verde de benefícios sem rolagem, "Últimas notícias" logo após os números.
 - `pdfs_v1.py`: troca os PDFs de orientação por conteúdo do site (regras → Normas; Manual do SISRC → `manual-do-sisrc.html`, com telas em `assets/img/sisrc/`; roteiro de show → `liberacao-de-shows.html#roteiro`).
 - `status_sistema.py`: bloco "Status do sistema" em `cronograma-de-repasses.html`. Para ativar, edite `STATUS_SISTEMA` na página (`configurado: true` e os períodos fechados em AAAA-MM-DD).
