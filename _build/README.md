@@ -20,4 +20,5 @@ Todos podem rodar de novo sem duplicar nada. Depois de qualquer um, rode `python
 - `home_v3.py`: 48 anos, Membro CISAC, faixa verde de benefícios sem rolagem, "Últimas notícias" logo após os números.
 - `pdfs_v1.py`: troca os PDFs de orientação por conteúdo do site (regras → Normas; Manual do SISRC → `manual-do-sisrc.html`, com telas em `assets/img/sisrc/`; roteiro de show → `liberacao-de-shows.html#roteiro`).
 - `status_sistema.py`: bloco "Status do sistema" em `cronograma-de-repasses.html`. Para ativar, edite `STATUS_SISTEMA` na página (`configurado: true` e os períodos fechados em AAAA-MM-DD).
+- `docs_v2.py`: transforma em páginas o Estatuto social, o Regulamento de distribuição e os Relatórios de atividades 2024 e 2023 (PDFs em `originais/documentos/`), e troca os links da Transparência. Usa `doctext.py` (Estatuto) e `regtext.py` (Regulamento). As tabelas que eram imagem no relatório de 2023 foram transcritas em `data/relatorios/*.tsv`. O script confere se nenhuma palavra ou número do PDF ficou de fora. Precisa de PyMuPDF (`pip install pymupdf`).
 - `data/extra_en.tsv`: traduções novas (pt TAB en), lidas pelo `i18n_build.py`.
