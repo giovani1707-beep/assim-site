@@ -103,8 +103,7 @@ def shell_body(key, chip, title, lead, toc, body, side=None):
 </section>
 <section class="section"><div class="wrap"><div class="doc">
   <nav class="doc__toc" aria-label="Nesta página"><span class="panel__title">Nesta página</span><ol style="list-style:none;padding-left:0">{tocl}</ol>
-    <p class="small muted" style="margin-top:16px">Texto integral do documento oficial.</p>
-    <p class="small"><a href="{PDF[key]}" target="_blank" rel="noopener">Ver o PDF original</a></p></nav>
+</nav>
   <article class="doc__body">
 {body}
   </article>
@@ -112,7 +111,18 @@ def shell_body(key, chip, title, lead, toc, body, side=None):
 '''
 
 
+# Removed on purpose (after the word checks, which still see the full text):
+# the closing "FIM DESTE DOCUMENTO" lines and the signature block with personal
+# contact data in the 2024 report.
+REMOVE = [
+    r'\s*<p class="small muted">FIM DESTE DOCUMENTO\.?</p>',
+    r'\s*<p><span class="small">Marcel Camargo e Godoy[^<]*</span></p>',
+]
+
+
 def write(key, title, desc, body):
+    for rx in REMOVE:
+        body = re.sub(rx, "", body)
     open(os.path.join(SITE, PAGE[key]), "w", encoding="utf-8").write(page(title, desc, None, body))
 
 

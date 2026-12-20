@@ -16,7 +16,7 @@ from shell import SITE, ARROW
 
 MARK = "<!-- compliance-v2 -->"
 EXT = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>')
-CHIP = '<span class="as-chip as-chip--tag" style="color:var(--orange-900)">{}</span>'
+CHIP = '<span class="as-chip as-chip--tag">{}</span>'
 
 MINC = [
     ("Relatório de gestão", "Despesas e taxa de administração do exercício anterior, gestão por categoria e quantidade de associados por tipo de titular."),
