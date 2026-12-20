@@ -40,6 +40,14 @@ def dictionary():
             d[pt[int(i)]] = en
             clean = pt[int(i)].replace("[email&#160;protected]", "").replace("[email protected]", "")
             d.setdefault(clean, en)
+    # extra_en.tsv: "<portuguese>\t<english>" pairs for text added after strings_pt.json was extracted
+    extra = os.path.join(HERE, "data", "extra_en.tsv")
+    if os.path.exists(extra):
+        for line in open(extra, encoding="utf-8"):
+            line = line.rstrip("\n")
+            if line.strip() and not line.startswith("#"):
+                k, en = line.split("\t", 1)
+                d[k] = en
     for s in pt:
         if s not in d and money(s):
             d[s] = money(s)
