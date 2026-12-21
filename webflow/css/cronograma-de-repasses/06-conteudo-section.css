@@ -1,0 +1,9 @@
+.month { background: rgb(245, 245, 245); border-radius: 24px; gap: 8px; display: flex; flex-direction: column; opacity: 0; padding: 24px; position: relative; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.month.is-visible { opacity: 1; transform: none; }
+.month-now { align-items: center; align-self: flex-start; background: transparent; border: 0px; border-radius: 999px; box-shadow: currentcolor 0px 0px 0px 1px inset; color: rgb(68, 82, 37); cursor: default; display: none; font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; height: 24px; letter-spacing: -0.2px; padding: 0px 10px; white-space: nowrap; transition: background 0.2s, color 0.2s; }
+.month-now:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.months { gap: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.on-green-soft { background: rgb(196, 219, 142); border-radius: 24px; color: rgb(68, 82, 37); gap: 8px; display: flex; flex-direction: column; opacity: 0; padding: 24px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.on-green-soft.is-visible { opacity: 1; transform: none; }
+.month.month-green { background-color: rgb(196, 219, 142); color: rgb(68, 82, 37); }
+.month-now.month-now-inline-flex { display: inline-flex; }

@@ -1,0 +1,9 @@
+.field-full { gap: 6px; display: flex; flex-direction: column; grid-column: 1 / -1; }
+.field-full-no-display { grid-column: 1 / -1; }
+.form { gap: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.muted-fs-16 { color: rgb(97, 97, 97); font: 400 16px / 24px "Stack Sans Text", Helvetica, Arial, sans-serif; letter-spacing: -0.3px; margin: 0px; text-wrap: pretty; }
+.section-field { font: 700 14px / 24px "Stack Sans Text", Helvetica, Arial, sans-serif; }
+.section-input { background: rgb(255, 255, 255); border: 0px; border-radius: 16px; box-shadow: rgb(224, 224, 224) 0px 0px 0px 2px inset; color: rgb(22, 22, 22); font: 400 16px / 24px "Stack Sans Text", Helvetica, Arial, sans-serif; min-height: 54px; padding: 14px 16px; }
+.section-input:focus { box-shadow: rgb(22, 22, 22) 0px 0px 0px 2px inset; outline: none; }
+.section-textarea { background: rgb(255, 255, 255); border: 0px; border-radius: 16px; box-shadow: rgb(224, 224, 224) 0px 0px 0px 2px inset; color: rgb(22, 22, 22); font: 400 16px / 24px "Stack Sans Text", Helvetica, Arial, sans-serif; min-height: 140px; padding: 14px 16px; resize: vertical; }
+.section-textarea:focus { box-shadow: rgb(22, 22, 22) 0px 0px 0px 2px inset; outline: none; }

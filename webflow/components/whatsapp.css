@@ -1,0 +1,10 @@
+.fab { align-items: center; background: rgb(171, 204, 93); border-radius: 35px 35px 8px; box-shadow: rgba(28, 32, 30, 0.22) 0px 12px 30px; color: rgb(22, 22, 22); gap: 14px; display: inline-flex; height: 70px; padding: 16px 24px; text-decoration: none; }
+.fab:hover { background-color: rgb(155, 191, 76); }
+.fab-wrap { bottom: 28px; position: fixed; right: 28px; z-index: 60; }
+.page-icon { flex: 0 0 auto; height: 32px; width: 32px; }
+.page-label { font-family: Oswald, "Arial Narrow", sans-serif; font-size: 22px; font-weight: 700; line-height: 22px; text-transform: uppercase; white-space: nowrap; }
+@media (max-width: 767px) {
+  .fab { border-bottom-left-radius: 30px; border-top-left-radius: 30px; border-top-right-radius: 30px; bottom: 16px; height: 60px; justify-content: center; padding: 0px; right: 16px; width: 60px; }
+  .fab-wrap { bottom: 16px; right: 16px; }
+  .page-label { clip: rect(0px, 0px, 0px, 0px); height: 1px; overflow: hidden; position: absolute; width: 1px; }
+}

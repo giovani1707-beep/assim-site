@@ -1,0 +1,3 @@
+.on-blue-soft { background: rgb(92, 180, 224); border-radius: 24px; color: rgb(9, 59, 84); gap: 8px; display: flex; flex-direction: column; opacity: 0; padding: 24px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.on-blue-soft.is-visible { opacity: 1; transform: none; }
+.stack-6-no-width { gap: 24px; display: flex; flex-direction: column; }

@@ -1,0 +1,8 @@
+.quem-esta-com-a-assim-link-ink { align-items: center; background: rgb(22, 22, 22); border-radius: 999px; color: rgb(255, 255, 255); gap: 4px; display: flex; flex: 0 0 auto; font-size: 16px; font-weight: 700; height: 37px; letter-spacing: -0.3px; padding: 8px 8px 8px 16px; text-decoration: none; transition: box-shadow 0.2s; }
+.quem-esta-com-a-assim-link-ink:hover { box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 0px 999px inset; }
+.quem-esta-com-a-assim-row-gap-12 { align-items: center; gap: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; padding: 8px 40px; }
+.quem-esta-com-a-assim-title { font-family: Oswald, sans-serif; font-size: 40px; font-weight: 700; line-height: 40px; margin: 0px; text-transform: uppercase; }
+@media (max-width: 767px) {
+  .quem-esta-com-a-assim-row-gap-12 { padding-left: 16px; padding-right: 16px; }
+  .quem-esta-com-a-assim-title { font-size: 32px; line-height: 36px; }
+}

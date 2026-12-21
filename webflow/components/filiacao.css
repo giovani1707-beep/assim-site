@@ -1,0 +1,26 @@
+.modal { background: rgb(255, 255, 255); border-radius: 40px; gap: 24px; display: flex; flex-direction: column; max-width: 100%; padding: 32px; position: relative; width: 760px; }
+.modal-close { background: rgb(245, 244, 240); border: 0px; border-radius: 999px; color: rgb(22, 22, 22); cursor: pointer; font-size: 18px; height: 38px; position: absolute; right: 20px; top: 20px; width: 38px; }
+.modal-close:hover { background-color: rgb(22, 22, 22); color: rgb(255, 255, 255); }
+.modal-close:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.modal-options { gap: 14px; display: grid; grid-template-columns: repeat(3, 1fr); }
+.modal-p { color: rgb(75, 81, 78); font-size: 15px; line-height: 23.25px; margin: 0px; }
+.modal-q { font-family: Oswald, "Arial Narrow", sans-serif; font-size: 38px; font-weight: 700; line-height: 38.76px; margin: 0px; padding-right: 48px; text-transform: uppercase; }
+.option-pf { background: rgb(171, 204, 93); border-radius: 24px; color: rgb(22, 22, 22); gap: 8px; display: flex; flex-direction: column; padding: 24px; text-decoration: none; }
+.option-pf:hover { background-color: rgb(22, 22, 22); color: rgb(255, 255, 255); }
+.option-pf:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.option-pj { background: rgb(22, 148, 210); border-radius: 24px; color: rgb(255, 255, 255); gap: 8px; display: flex; flex-direction: column; padding: 24px; text-decoration: none; }
+.option-pj:hover { background-color: rgb(22, 22, 22); }
+.option-pj:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.option-prod { background: rgb(245, 158, 45); border-radius: 24px; color: rgb(98, 63, 18); gap: 8px; display: flex; flex-direction: column; padding: 24px; text-decoration: none; }
+.option-prod:hover { background-color: rgb(22, 22, 22); color: rgb(255, 255, 255); }
+.option-prod:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.scrim { align-items: center; background: rgba(22, 22, 22, 0.62); inset: 0px; display: flex; justify-content: center; padding: 40px; position: fixed; z-index: 80; }
+.scrim.is-hidden { display: none; }
+.scrim-label { font-family: Oswald, "Arial Narrow", sans-serif; font-size: 24px; font-weight: 700; line-height: 1; text-transform: uppercase; }
+.scrim-label-weight-300 { font-size: 13.5px; font-weight: 300; line-height: 19.575px; }
+@media (max-width: 767px) {
+  .modal { border-radius: 28px; padding: 24px; }
+  .modal-options { grid-template-columns: 1fr; }
+  .modal-q { font-size: 28px; line-height: 30px; }
+  .scrim { align-items: flex-end; padding: 16px; }
+}

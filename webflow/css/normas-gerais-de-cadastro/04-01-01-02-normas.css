@@ -1,0 +1,2 @@
+.normas { gap: 40px; display: flex; flex-direction: column; max-width: 760px; opacity: 0; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.normas.is-visible { opacity: 1; transform: none; }

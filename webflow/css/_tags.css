@@ -1,0 +1,4 @@
+body { font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; color: rgb(22, 22, 22); -webkit-font-smoothing: antialiased; font-optical-sizing: auto; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: rgb(255, 255, 255) }
+html { scroll-behavior: smooth }
+a { color: inherit }
+img { max-width: 100% }

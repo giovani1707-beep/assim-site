@@ -1,0 +1,4 @@
+.carousel-row { gap: 16px; display: flex; padding: 0px 40px; width: max-content; will-change: transform; }
+@media (max-width: 767px) {
+  .carousel-row { padding-left: 16px; padding-right: 16px; }
+}

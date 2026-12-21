@@ -1,0 +1,8 @@
+.btn-icon-end-mt-24 { align-items: center; background: rgb(22, 22, 22); border: 0px; border-radius: 999px; color: rgb(255, 255, 255); gap: 4px; cursor: pointer; display: inline-flex; font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; height: 37px; letter-spacing: -0.3px; line-height: 24px; margin-top: 24px; padding: 8px 8px 8px 16px; text-decoration: none; white-space: nowrap; transition: box-shadow 0.2s, background 0.2s, color 0.2s; }
+.btn-icon-end-mt-24:hover { box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 0px 999px inset; }
+.btn-icon-end-mt-24:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.on-orange-soft-radius-40-right-40 { background: rgb(250, 211, 160); border-radius: 40px; color: rgb(98, 63, 18); opacity: 0; padding: 32px 40px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.on-orange-soft-radius-40-right-40.is-visible { opacity: 1; transform: none; }
+@media (max-width: 767px) {
+  .on-orange-soft-radius-40-right-40 { border-radius: 32px; padding: 24px; }
+}

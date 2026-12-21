@@ -1,0 +1,7 @@
+.report-section-box { background: rgb(22, 148, 210); border-radius: 4px 0px 0px 4px; cursor: default; height: 100%; width: 70.4%; }
+.report-section-box:hover { filter: brightness(0.9); outline: none; }
+.report-section-box:focus-visible { filter: brightness(0.9); outline: none; }
+.report-section-box-orange { background: rgb(245, 158, 45); border-radius: 0px 4px 4px 0px; cursor: default; height: 100%; width: 29.6%; }
+.report-section-box-orange:hover { filter: brightness(0.9); outline: none; }
+.report-section-box-orange:focus-visible { filter: brightness(0.9); outline: none; }
+.stackbar { gap: 2px; display: flex; height: 28px; }

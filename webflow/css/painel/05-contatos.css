@@ -1,0 +1,11 @@
+.contatos-label { color: rgb(22, 22, 22); font-size: 12px; font-weight: 700; letter-spacing: 0.2px; line-height: 1; text-transform: uppercase; }
+.contatos-label-fs-16 { color: rgb(22, 22, 22); font-size: 16px; letter-spacing: -0.3px; line-height: 24px; }
+.contatos-link { background: rgb(255, 255, 255); border-radius: 16px; color: rgb(22, 22, 22); gap: 2px; display: flex; flex-direction: column; padding: 14px 16px; text-decoration: none; transition: box-shadow 0.2s; }
+.contatos-link:hover { box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 999px inset; }
+.contatos-row { align-items: flex-start; background: rgb(238, 238, 238); border-radius: 40px; color: rgb(22, 22, 22); gap: 32px; display: flex; flex-wrap: wrap; max-width: 1200px; opacity: 0; padding: 40px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); width: 100%; }
+.contatos-row.is-visible { opacity: 1; transform: none; }
+.contatos-section { display: flex; justify-content: center; padding: 0px 24px 56px; }
+.contatos-stack { gap: 8px; display: flex; flex: 1 1 320px; flex-direction: column; }
+@media (max-width: 767px) {
+  .contatos-section { padding-left: 16px; padding-right: 16px; }
+}

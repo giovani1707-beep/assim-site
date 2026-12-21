@@ -1,0 +1,7 @@
+.numeros-label { font-family: Oswald, sans-serif; font-size: 30px; font-weight: 700; line-height: 30px; }
+.numeros-link { color: rgb(22, 22, 22); font-family: Oswald, sans-serif; font-size: 30px; font-weight: 700; line-height: 30px; text-decoration: none; }
+.numeros-link:hover { color: rgb(22, 148, 210); }
+.numeros-section { gap: 16px; display: flex; flex-wrap: wrap; padding: 72px 40px; }
+@media (max-width: 767px) {
+  .numeros-section { padding: 40px 16px; }
+}

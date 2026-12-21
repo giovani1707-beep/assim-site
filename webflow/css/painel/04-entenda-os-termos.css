@@ -1,0 +1,13 @@
+.entenda-os-termos-label { color: rgb(9, 59, 84); font-size: 16px; letter-spacing: -0.3px; line-height: 24px; }
+.entenda-os-termos-label-green { color: rgb(68, 82, 37); font-family: Oswald, sans-serif; font-size: 28px; font-weight: 700; line-height: 32px; text-transform: uppercase; }
+.entenda-os-termos-label-orange-fs-16 { color: rgb(98, 63, 18); font-size: 16px; letter-spacing: -0.3px; line-height: 24px; }
+.entenda-os-termos-section { display: flex; justify-content: center; padding: 56px 24px; }
+.entenda-os-termos-stack { background: rgb(196, 219, 142); border-radius: 24px; gap: 8px; display: flex; flex-direction: column; min-height: 160px; opacity: 0; padding: 24px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.entenda-os-termos-stack.is-visible { opacity: 1; transform: none; }
+.entenda-os-termos-label-green.entenda-os-termos-label-blue { color: rgb(9, 59, 84); }
+.entenda-os-termos-label-green.entenda-os-termos-label-orange { color: rgb(98, 63, 18); }
+.entenda-os-termos-stack.entenda-os-termos-stack-blue { background-color: rgb(92, 180, 224); }
+.entenda-os-termos-stack.entenda-os-termos-stack-orange { background-color: rgb(248, 187, 108); }
+@media (max-width: 767px) {
+  .entenda-os-termos-section { padding-left: 16px; padding-right: 16px; }
+}

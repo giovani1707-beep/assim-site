@@ -1,0 +1,7 @@
+.servicos-field { align-items: center; background: rgb(255, 255, 255); border-radius: 999px; box-shadow: rgb(224, 224, 224) 0px 0px 0px 2px inset; gap: 8px; display: flex; flex: 0 1 420px; height: 54px; margin-left: auto; min-width: 260px; padding: 0px 8px 0px 20px; }
+.servicos-icon { flex: 0 0 auto; }
+.servicos-input { background: transparent; border: 0px; color: rgb(22, 22, 22); flex: 1 1 0%; font-family: "Stack Sans Text", sans-serif; font-size: 16px; height: 100%; letter-spacing: -0.3px; min-width: 0px; outline: none; }
+.servicos-title { color: rgb(22, 22, 22); font-family: Oswald, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 44px; margin: 0px; text-transform: uppercase; }
+@media (max-width: 767px) {
+  .servicos-title { font-size: 32px; line-height: 36px; }
+}

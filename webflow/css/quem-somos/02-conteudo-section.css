@@ -1,0 +1,2 @@
+.chip-tag-green { align-items: center; background: transparent; border: 0px; border-radius: 999px; box-shadow: currentcolor 0px 0px 0px 1px inset; color: rgb(68, 82, 37); cursor: default; display: inline-flex; font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; height: auto; letter-spacing: -0.3px; line-height: 24px; padding: 2px 12px; white-space: nowrap; transition: background 0.2s, color 0.2s; }
+.chip-tag-green:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }

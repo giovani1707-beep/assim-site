@@ -1,0 +1,4 @@
+.btn-icon-end-ink { align-items: center; align-self: flex-start; background: transparent; border: 0px; border-radius: 999px; box-shadow: rgb(97, 97, 97) 0px 0px 0px 2px inset; color: rgb(22, 22, 22); gap: 4px; cursor: pointer; display: inline-flex; font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; height: 37px; letter-spacing: -0.3px; line-height: 24px; padding: 8px 8px 8px 16px; text-decoration: none; white-space: nowrap; transition: box-shadow 0.2s, background 0.2s, color 0.2s; }
+.btn-icon-end-ink:hover { background-color: rgb(97, 97, 97); color: rgb(255, 255, 255); }
+.btn-icon-end-ink:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.chip-eyebrow.chip-eyebrow-orange { color: rgb(98, 63, 18); }

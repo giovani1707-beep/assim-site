@@ -1,0 +1,15 @@
+.faq { display: flex; flex-direction: column; }
+.faq-label { background: url("/assets/v2/icon-plus.svg") center center / contain no-repeat; flex: 0 0 auto; font-size: 16px; font-weight: 700; height: 24px; letter-spacing: -0.3px; line-height: 24px; width: 24px; }
+.faq-label.is-hidden { display: none; }
+.faq-link { align-items: center; color: rgb(22, 22, 22); gap: 4px; display: flex; flex: 0 0 auto; font-size: 16px; font-weight: 700; height: 38px; letter-spacing: -0.3px; text-decoration: none; }
+.faq-link:hover { color: rgb(22, 148, 210); }
+.faq-row { align-items: center; gap: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; }
+.faq-section { padding: 40px 40px 50px; }
+.faq-stack { background: rgb(255, 255, 255); border-radius: 28px; gap: 24px; display: flex; flex-direction: column; padding: 24px; }
+.faq-title { font-family: Oswald, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 44px; margin: 0px; padding: 0px 8px; text-transform: uppercase; }
+.faq-label.faq-label-icon-remove { background-image: url("/assets/v2/icon-remove.svg"); }
+.faq-q.faq-q-family-stack-sans-t { font-family: "Stack Sans Text", sans-serif; }
+@media (max-width: 767px) {
+  .faq-section { padding-left: 16px; padding-right: 16px; }
+  .faq-title { font-size: 32px; line-height: 36px; }
+}

@@ -1,0 +1,6 @@
+.panel-reveal-2 { background: rgb(245, 245, 245); border-radius: 32px; gap: 16px; display: flex; flex-direction: column; min-width: 0px; padding: 24px; }
+.people { gap: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.person { background: rgb(255, 255, 255); border-radius: 16px; gap: 4px; display: flex; flex-direction: column; opacity: 0; padding: 16px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.person.is-visible { opacity: 1; transform: none; }
+.person-name { font-family: Oswald, "Arial Narrow", sans-serif; font-size: 20px; font-weight: 600; letter-spacing: -0.3px; line-height: 24px; text-transform: uppercase; }
+.person-role { color: rgb(97, 97, 97); font-size: 12px; font-weight: 700; letter-spacing: 0.2px; line-height: 1; text-transform: uppercase; }

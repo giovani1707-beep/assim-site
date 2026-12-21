@@ -1,0 +1,5 @@
+.subnav-link { align-items: center; border-radius: 999px; box-shadow: rgb(22, 22, 22) 0px 0px 0px 1px inset; color: rgb(22, 22, 22); display: inline-flex; flex: 0 0 auto; font-size: 14px; height: 33px; letter-spacing: -0.2px; padding: 0px 12px; text-decoration: none; white-space: nowrap; }
+.subnav-link:hover { background: rgb(238, 238, 238); }
+.subnav-link-ink { align-items: center; background: rgb(22, 22, 22); border-radius: 999px; box-shadow: rgb(22, 22, 22) 0px 0px 0px 1px inset; color: rgb(255, 255, 255); display: inline-flex; flex: 0 0 auto; font-size: 14px; height: 33px; letter-spacing: -0.2px; padding: 0px 12px; text-decoration: none; white-space: nowrap; }
+.subnav-row { gap: 8px; display: flex; max-width: 1200px; overflow-x: auto; padding: 4px 2px; scrollbar-width: none; width: 100%; }
+.subnav.subnav-right-24 { display: flex; justify-content: center; padding-left: 24px; padding-right: 24px; }

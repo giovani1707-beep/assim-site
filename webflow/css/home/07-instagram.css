@@ -1,0 +1,19 @@
+.instagram-box { background: url("/assets/v2/ig-1.png") center center / cover no-repeat; height: 100%; transform: scale(1); transform-origin: center center; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); width: 100%; }
+.instagram-grid { gap: 8px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.instagram-label { font-family: Oswald, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 44px; text-transform: uppercase; }
+.instagram-link { background: rgb(232, 230, 224); border-radius: 12px; color: rgb(22, 22, 22); display: block; height: 288px; overflow: hidden; text-decoration: none; }
+.instagram-link:hover { color: rgb(22, 148, 210); }
+.instagram-link-green { align-items: center; background: rgb(171, 204, 93); border-radius: 999px; color: rgb(22, 22, 22); gap: 4px; display: flex; flex: 0 0 auto; font-size: 16px; font-weight: 700; height: 37px; letter-spacing: -0.3px; padding: 8px 8px 8px 16px; text-decoration: none; }
+.instagram-link-green:hover { background-color: rgb(22, 22, 22); color: rgb(255, 255, 255); }
+.instagram-row { align-items: center; gap: 8px; display: flex; }
+.instagram-stack { display: flex; flex: 1 1 0%; flex-direction: column; min-width: 0px; }
+.instagram-stack-white { background: rgb(255, 255, 255); border-radius: 40px; gap: 16px; display: flex; flex-direction: column; padding: 24px; }
+.instagram-box.instagram-box-ig-4 { background-image: url("/assets/v2/ig-4.png"); }
+.instagram-box.instagram-box-ig-5 { background-image: url("/assets/v2/ig-5.png"); }
+.instagram-box.instagram-box-ig-6 { background-image: url("/assets/v2/ig-6.png"); }
+.instagram-box.instagram-box-ig-a-assim { background-image: url("/assets/v3/ig-a-assim.jpg"); }
+.instagram-box.instagram-box-ig-cue-sheet { background-image: url("/assets/v3/ig-cue-sheet.jpg"); }
+.instagram-box.instagram-box-ig-disco { background-image: url("/assets/v3/ig-disco.jpg"); }
+.instagram-box.instagram-box-ig-ep30 { background-image: url("/assets/v3/ig-ep30.png"); }
+.instagram-box.instagram-box-ig-sao-joao { background-image: url("/assets/v3/ig-sao-joao.png"); }
+.instagram-box.instagram-box-ig-simples-assim { background-image: url("/assets/v3/ig-simples-assim.jpg"); }

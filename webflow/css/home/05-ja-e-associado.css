@@ -1,0 +1,10 @@
+.ja-e-associado-link { align-items: center; background: rgb(92, 180, 224); border-radius: 16px; color: rgb(9, 59, 84); display: flex; font-size: 16px; height: 40px; letter-spacing: -0.3px; line-height: 24px; padding: 8px 12px; text-decoration: none; white-space: nowrap; transition: box-shadow 0.2s; }
+.ja-e-associado-link:hover { box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 0px 999px inset; }
+.ja-e-associado-row { gap: 8px; display: flex; flex: 0 1 643px; flex-wrap: wrap; justify-content: center; }
+.ja-e-associado-section { align-items: center; gap: 24px; display: flex; flex-wrap: wrap; padding: 104px 40px; }
+.ja-e-associado-stack { align-items: flex-start; gap: 16px; display: flex; flex: 1 1 400px; flex-direction: column; }
+.ja-e-associado-title { color: rgb(9, 59, 84); font-family: Oswald, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -1px; line-height: 55px; margin: 0px; max-width: 600px; text-transform: uppercase; }
+@media (max-width: 767px) {
+  .ja-e-associado-section { padding: 56px 16px; }
+  .ja-e-associado-title { font-size: 32px; line-height: 36px; }
+}

@@ -1,0 +1,6 @@
+.btn-dark-start { align-items: center; align-self: flex-start; background: rgb(22, 22, 22); border: 0px; border-radius: 999px; color: rgb(255, 255, 255); gap: 4px; cursor: pointer; display: inline-flex; font-family: "Stack Sans Text", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; height: 37px; letter-spacing: -0.3px; line-height: 24px; padding: 8px 16px; text-decoration: none; white-space: nowrap; transition: box-shadow 0.2s, background 0.2s, color 0.2s; }
+.btn-dark-start:hover { box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 0px 999px inset; }
+.btn-dark-start:focus-visible { outline: rgb(22, 22, 22) solid 2px; outline-offset: 2px; }
+.on-green-radius-32 { background: rgb(171, 204, 93); border-radius: 32px; color: rgb(68, 82, 37); gap: 24px; display: flex; flex-direction: column; justify-content: space-between; min-height: 424px; opacity: 0; padding: 24px; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.on-green-radius-32.is-hidden { display: none; }
+.on-green-radius-32.is-visible { opacity: 1; transform: none; }

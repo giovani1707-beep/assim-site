@@ -1,0 +1,2 @@
+.atas-box { opacity: 0; transform: translateY(24px); transition: opacity 0.8s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.atas-box.is-visible { opacity: 1; transform: none; }

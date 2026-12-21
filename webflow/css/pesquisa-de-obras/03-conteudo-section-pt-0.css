@@ -1,0 +1,4 @@
+.cards3-w-100 { gap: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin: 0px auto; max-width: 1200px; padding: 0px 24px; width: 100%; }
+@media (max-width: 767px) {
+  .cards3-w-100 { padding-left: 16px; padding-right: 16px; }
+}

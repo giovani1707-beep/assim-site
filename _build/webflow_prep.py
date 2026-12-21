@@ -9,16 +9,15 @@ Run after unbundle.py (order in README.md). It is idempotent.
    nothing page-specific (site.js marks the current link).
 4. assets/css/assim.css: generated blocks (Inter, classes, old bundle rules) rebuilt between
    markers; every breakpoint mapped to Webflow's desktop-first ones: 991, 767, 479.
-5. webflow/ (Portuguese only): pages.json, one fragment per page (the <main>, links without
-   .html), components/, assim.css, classes.json, site.js.
+5. webflow/ (Portuguese only) is exported by webflow_export.py: readable classes, no !important,
+   one file per section with its CSS, components, tokens.json, classes-map.json, verificar.py.
 """
-import glob, json, os, re, shutil, sys
+import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
 import estilos  # noqa: E402
-from cssparse import blocks  # noqa: E402
 
 CNPJ_OLD, CNPJ = "00.000.000/0000-00", "43.985.563/0001-99"
 ASSET_V = "20261220a"
@@ -124,87 +123,14 @@ def step_css():
     write(CSS, css)
 
 
-def wf_links(t):
-    def href(m):
-        q, val = m.group(1), m.group(2)
-        if re.match(r"^[a-z]+:|^#|^//", val):
-            return m.group(0)
-        mm = re.match(r"^(?:\./)?([\w-]+)\.html(#.*)?$", val)
-        if mm:
-            slug = "" if mm.group(1) == "index" else mm.group(1)
-            return f'{q}="/{slug}{mm.group(2) or ""}"'
-        if val.startswith("assets/"):
-            return f'{q}="/{val}"'
-        return m.group(0)
-    t = re.sub(r'\b(href|src|poster)="([^"]*)"', href, t)
-    return t
-
-
-def one_root(fragment, what):
-    from bs4 import BeautifulSoup
-    roots = [c for c in BeautifulSoup(fragment, "html.parser").contents if getattr(c, "name", None) or str(c).strip()]
-    if len(roots) != 1:
-        raise SystemExit(f"{what}: {len(roots)} roots")
-
-
 def step_export():
-    if os.path.isdir(OUT):
-        shutil.rmtree(OUT)
-    os.makedirs(os.path.join(OUT, "paginas"))
-    os.makedirs(os.path.join(OUT, "components"))
-    master = read(os.path.join(SITE, "faq.html"))
-    head, tail = components(master)
-    comps = {
-        "header.html": head,
-        "footer.html": re.search(r'<div class="site-footer-wrap">[\s\S]*?</footer>\n</div>', tail).group(0),
-        "whatsapp.html": FAB.search(tail).group(0),
-        "filiacao.html": MODAL.search(tail).group(0),
-    }
-    classes = {}
-    for name, t in comps.items():
-        t = wf_links(t).strip() + "\n"
-        one_root(t, name)
-        if re.search(r"<script|\son\w+=", t):
-            raise SystemExit(f"{name}: script in component")
-        write(os.path.join(OUT, "components", name), t)
-        for c in re.findall(r'class="([^"]*)"', t):
-            for k in c.split():
-                classes.setdefault(k, set()).add("components/" + name)
-    meta = []
-    for p in pages("pt"):
-        name = os.path.basename(p)
-        t = read(p)
-        main = re.search(r'<main id="conteudo">[\s\S]*?</main>', t).group(0)
-        frag = wf_links(main).strip() + "\n"
-        one_root(frag, name)
-        slug = "" if name == "index.html" else name[:-5]
-        fn = f"paginas/{slug or 'home'}.html"
-        write(os.path.join(OUT, fn), frag)
-        title = re.search(r"<title>(.*?)</title>", t).group(1)
-        desc = re.search(r'<meta name="description" content="([^"]*)"', t)
-        import html as H
-        meta.append({
-            "arquivo": fn, "pagina_original": name, "slug": "/" + slug,
-            "titulo": H.unescape(title), "descricao": H.unescape(desc.group(1)) if desc else "",
-            "tipo": TYPES.get(name, "estática"),
-            "fundo_cinza": 'class="frame frame--grey"' in t,
-        })
-        for c in re.findall(r'class="([^"]*)"', frag):
-            for k in c.split():
-                classes.setdefault(k, set()).add(fn)
-    json.dump(meta, open(os.path.join(OUT, "pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    css = read(CSS).replace('url("../', 'url("/assets/')
-    write(os.path.join(OUT, "assim.css"), css)
-    defined = set()
-    for pre, body in blocks(css):
-        for x in [pre] + ([p for p, _ in blocks(body)] if pre.startswith("@media") else []):
-            defined.update(re.findall(r"\.([A-Za-z_][\w-]*)", x))
-    out = {k: {"no_css": k in defined, "usada_em": sorted(v)} for k, v in sorted(classes.items())}
-    json.dump(out, open(os.path.join(OUT, "classes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    shutil.copy(os.path.join(SITE, "assets", "js", "site.js"), os.path.join(OUT, "site.js"))
-    shutil.copy(os.path.join(HERE, "docs", "webflow-README.md"), os.path.join(OUT, "README.md"))
-    print(f"webflow/: {len(meta)} páginas, {len(comps)} componentes, {len(out)} classes "
-          f"({sum(1 for v in out.values() if not v['no_css'])} sem regra no CSS, usadas só pelo site.js ou como marcador)")
+    """webflow/ is built by webflow_export.py (semantic classes, one file per section) and checked."""
+    import subprocess
+    import webflow_export
+    webflow_export.main()
+    r = subprocess.run([sys.executable, os.path.join(OUT, "verificar.py")])
+    if r.returncode:
+        raise SystemExit("webflow/verificar.py falhou")
 
 
 def main():

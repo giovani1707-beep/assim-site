@@ -1,0 +1,25 @@
+.beneficios-box { background: url("/assets/v3/icon-balance.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-box-grow-0 { flex: 0 1 360px; min-width: 0px; }
+.beneficios-box-icon-diversity { background: url("/assets/v3/icon-diversity.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-box-icon-handshake { background: url("/assets/v3/icon-handshake.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-box-icon-music-note { background: url("/assets/v3/icon-music-note.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-box-icon-payment { background: url("/assets/v3/icon-payment.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-box-icon-public { background: url("/assets/v3/icon-public.svg") center center / contain no-repeat; height: 40px; width: 40px; }
+.beneficios-label-family-oswald-sans { color: rgb(68, 82, 37); font-family: Oswald, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; line-height: 28px; text-transform: uppercase; }
+.beneficios-label-w-40 { align-items: center; display: flex; flex: 0 0 auto; height: 40px; justify-content: center; width: 40px; }
+.beneficios-row { align-items: center; gap: 8px; display: flex; min-height: 40px; }
+.benefit-grid { gap: 16px; display: grid; flex: 0 1 760px; grid-template-columns: repeat(2, minmax(0px, 1fr)); min-width: 0px; }
+.benefit-item { background: rgb(171, 204, 93); border-radius: 24px; gap: 8px; display: flex; flex-direction: column; padding: 24px; }
+.benefit-section { background: rgb(196, 219, 142); padding: 96px 40px; }
+.benefit-wrap { align-items: center; gap: 56px; display: flex; justify-content: center; margin: 0px auto; max-width: 1200px; }
+.rise { color: rgb(68, 82, 37); font-family: Oswald, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -1px; line-height: 52px; margin: 0px; text-transform: uppercase; }
+@media (max-width: 991px) {
+  .benefit-item { padding: 20px; }
+}
+@media (max-width: 767px) {
+  .beneficios-box-grow-0 { flex-basis: auto; flex-shrink: 0; }
+  .benefit-grid { flex-basis: auto; flex-shrink: 0; grid-template-columns: 1fr; }
+  .benefit-section { padding: 56px 16px; }
+  .benefit-wrap { align-items: stretch; gap: 24px; flex-direction: column; }
+  .rise { font-size: 32px; line-height: 36px; }
+}

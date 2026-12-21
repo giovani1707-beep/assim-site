@@ -4,6 +4,9 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const EN = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  /* State classes for the Webflow build (is-hidden, is-open, ...): set next to the attributes */
+  const setHidden = (el, h) => { el.hidden = h; el.classList.toggle('is-hidden', h); };
+  const deep = (el, cls, on) => [el, ...el.querySelectorAll('*')].forEach(x => x.classList.toggle(cls, on));
 
   /* Mobile menu */
   const header = $('header[data-hdr]');
@@ -11,6 +14,7 @@
   const setMenu = open => {
     if (!header) return;
     header.dataset.menu = open ? 'open' : 'closed';
+    deep(header, 'is-open', open);
     burger && burger.setAttribute('aria-expanded', String(open));
     burger && burger.setAttribute('aria-label', EN ? (open ? 'Close menu' : 'Open menu') : (open ? 'Fechar menu' : 'Abrir menu'));
   };
@@ -21,15 +25,17 @@
   const here = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
   const target = a => (a.getAttribute('href') || '').split('#')[0].replace(/^(\.\.\/|\.\/|\/)+/, '').replace(/\.html$/, '') || 'index';
   $$('header[data-hdr] a[href], footer.as-footer a[href]').forEach(a => {
-    if (!a.hasAttribute('target') && !a.getAttribute('href').includes('#') && target(a) === here) a.setAttribute('aria-current', 'page');
+    if (!a.hasAttribute('target') && !a.getAttribute('href').includes('#') && target(a) === here) { a.setAttribute('aria-current', 'page'); a.classList.add('is-current'); }
   });
 
   /* Language toggle: Portuguese pages live at the root, English copies in /en/ */
-  $$('.as-toggle').forEach(t => $$('button', t).forEach(b => b.addEventListener('click', () => {
+  $$('.as-toggle, [data-lang-toggle]').forEach(t => { if (t.dataset.lang === 'en') deep(t, 'is-en', true); });
+  $$('.as-toggle, [data-lang-toggle]').forEach(t => $$('button', t).forEach(b => b.addEventListener('click', () => {
     const want = b.dataset.lang;
     if ((want === 'en') === EN) return;
     t.dataset.lang = want;
-    $$('button', t).forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    deep(t, 'is-en', want === 'en');
+    $$('button', t).forEach(x => { x.setAttribute('aria-pressed', String(x === b)); x.classList.toggle('is-pressed', x === b); });
     const file = (location.pathname.split('/').pop() || 'index.html') + location.hash;
     location.href = (want === 'en' ? 'en/' : '../') + file;
   })));
@@ -41,13 +47,13 @@
     if (!scrim) return;
     setMenu(false);
     lastFocus = document.activeElement;
-    scrim.hidden = false;
+    setHidden(scrim, false);
     document.body.style.overflow = 'hidden';
-    const first = $('.as-option', scrim); first && first.focus();
+    const first = $('.as-option, [data-option]', scrim); first && first.focus();
   };
   const closeModal = () => {
     if (!scrim || scrim.hidden) return;
-    scrim.hidden = true;
+    setHidden(scrim, true);
     document.body.style.overflow = '';
     lastFocus && lastFocus.focus();
   };
@@ -64,10 +70,10 @@
 
   /* Reveal on scroll */
   const rv = $$('[data-reveal]');
-  if (reduce || !('IntersectionObserver' in window)) rv.forEach(el => el.classList.add('in'));
+  if (reduce || !('IntersectionObserver' in window)) rv.forEach(el => el.classList.add('in', 'is-visible'));
   else {
     const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      if (e.isIntersecting) { e.target.classList.add('in', 'is-visible'); io.unobserve(e.target); }
     }), { threshold: 0.08 });
     rv.forEach((el, i) => { el.style.transitionDelay = (Math.min(i % 4, 3) * 90) + 'ms'; io.observe(el); });
   }
@@ -93,16 +99,16 @@
         const okAll = !(cat === 'todos' && it.hasAttribute('data-not-all'));
         const ok = okCat && okQ && okAll;
         if (ok) shown++;
-        it.hidden = !ok || (size > 0 && shown > limit);
+        setHidden(it, !ok || (size > 0 && shown > limit));
       });
-      if (more) more.hidden = !(size > 0 && shown > limit);
-      groups.forEach(g => { g.hidden = !$$('[data-item]', g).some(i => !i.hidden); });
-      if (empty) { empty.hidden = shown > 0; const t = $('[data-term]', empty); t && (t.textContent = q ? q.value.trim() : ''); }
+      if (more) setHidden(more, !(size > 0 && shown > limit));
+      groups.forEach(g => setHidden(g, !$$('[data-item]', g).some(i => !i.hidden)));
+      if (empty) { setHidden(empty, shown > 0); const t = $('[data-term]', empty); t && (t.textContent = q ? q.value.trim() : ''); }
     };
     chips.forEach(c => c.addEventListener('click', () => {
       cat = c.dataset.filter;
       limit = size;
-      chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
+      chips.forEach(x => { x.setAttribute('aria-pressed', String(x === c)); x.classList.toggle('is-pressed', x === c); });
       apply();
     }));
     q && q.addEventListener('input', apply);
@@ -112,11 +118,11 @@
 
   /* FAQ accordion — one open at a time */
   $$('.as-faq, [data-faq]').forEach(list => {
-    const qs = $$('.as-faq__q', list);
+    const qs = $$('.as-faq__q, [data-faq-q]', list);
     const set = (btn, open) => {
       btn.setAttribute('aria-expanded', String(open));
-      const a = document.getElementById(btn.getAttribute('aria-controls')); a && (a.hidden = !open);
-      $$('[data-ico]', btn).forEach(i => { i.hidden = i.dataset.ico !== (open ? 'remove' : 'plus'); });
+      const a = document.getElementById(btn.getAttribute('aria-controls')); a && setHidden(a, !open);
+      $$('[data-ico]', btn).forEach(i => setHidden(i, i.dataset.ico !== (open ? 'remove' : 'plus')));
     };
     qs.forEach(b => b.addEventListener('click', () => {
       const open = b.getAttribute('aria-expanded') !== 'true';
@@ -159,23 +165,23 @@
 
   /* Chart tooltips */
   const tip = document.createElement('div'); tip.className = 'tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);
-  const show = (el, x, y) => { tip.textContent = el.dataset.tip; tip.classList.add('on'); const w = tip.offsetWidth; tip.style.left = Math.min(window.innerWidth - w - 8, x + 12) + 'px'; tip.style.top = (y - 36) + 'px'; };
+  const show = (el, x, y) => { tip.textContent = el.dataset.tip; tip.classList.add('on', 'is-on'); const w = tip.offsetWidth; tip.style.left = Math.min(window.innerWidth - w - 8, x + 12) + 'px'; tip.style.top = (y - 36) + 'px'; };
   $$('[data-tip]').forEach(el => {
     el.tabIndex = 0;
     el.addEventListener('pointermove', e => show(el, e.clientX, e.clientY));
-    el.addEventListener('pointerleave', () => tip.classList.remove('on'));
+    el.addEventListener('pointerleave', () => tip.classList.remove('on', 'is-on'));
     el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); show(el, r.left + r.width / 2, r.top); });
-    el.addEventListener('blur', () => tip.classList.remove('on'));
+    el.addEventListener('blur', () => tip.classList.remove('on', 'is-on'));
   });
 
   /* Report: highlight the section in view */
-  const toc = $$('.toc a');
+  const toc = $$('.toc a, [data-toc] a');
   if (toc.length && 'IntersectionObserver' in window) {
     const map = new Map(toc.map(a => [a.getAttribute('href').slice(1), a]));
     const io2 = new IntersectionObserver(es => es.forEach(e => {
       if (!e.isIntersecting) return;
-      toc.forEach(a => a.removeAttribute('aria-current'));
-      const a = map.get(e.target.id); if (a) { a.setAttribute('aria-current', 'true'); a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' }); }
+      toc.forEach(a => { a.removeAttribute('aria-current'); a.classList.remove('is-current'); });
+      const a = map.get(e.target.id); if (a) { a.setAttribute('aria-current', 'true'); a.classList.add('is-current'); a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' }); }
     }), { rootMargin: '-40% 0px -55% 0px' });
     map.forEach((a, id) => { const s = document.getElementById(id); s && io2.observe(s); });
   }

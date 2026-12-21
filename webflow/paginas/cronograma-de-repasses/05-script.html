@@ -1,0 +1,35 @@
+<script>
+var STATUS_SISTEMA = {
+  // Mude para true quando os períodos estiverem definidos.
+  configurado: false,
+  // Períodos em que o sistema fica FECHADO para alterações (AAAA-MM-DD, os dois dias incluídos).
+  fechado: [
+    // { inicio: '2027-01-10', fim: '2027-01-20' },
+  ]
+};
+(function () {
+  var box = document.querySelector('[data-sys-status]');
+  if (!box || !STATUS_SISTEMA.configurado) return;
+  var lang = document.documentElement.lang || 'pt-BR';
+  function d(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function fmt(s) { return d(s).toLocaleDateString(lang, { day: 'numeric', month: 'long' }); }
+  var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  var lista = (STATUS_SISTEMA.fechado || []).slice().sort(function (a, b) { return d(a.inicio) - d(b.inicio); });
+  var atual = null, proximo = null;
+  lista.forEach(function (p) {
+    if (d(p.inicio) <= hoje && hoje <= d(p.fim)) atual = atual || p;
+    else if (d(p.inicio) > hoje) proximo = proximo || p;
+  });
+  var estado = atual ? 'fechado' : 'aberto', periodo = atual || proximo;
+  box.querySelectorAll('[data-sys-state]').forEach(function (el) { el.hidden = el.getAttribute('data-sys-state') !== estado; });
+  var alvo = box.querySelector('[data-sys-state="' + estado + '"]');
+  if (periodo) {
+    alvo.querySelector('[data-sys-ini]').textContent = fmt(periodo.inicio);
+    alvo.querySelector('[data-sys-fim]').textContent = fmt(periodo.fim);
+    var nx = alvo.querySelector('[data-sys-next]'); if (nx) nx.hidden = false;
+  }
+  box.classList.remove('on-sunken');
+  box.classList.add(atual ? 'on-orange-soft' : 'on-green-soft');
+  box.setAttribute('data-state', estado);
+})();
+</script>
